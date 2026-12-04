@@ -1,0 +1,328 @@
+[
+{
+"name": "Entomb",
+"type": "spell",
+"img": "icons/svg/book.svg",
+"folder": "3rd level",
+"system": {
+"list": "magicuser",
+"level": 3,
+"school": "",
+"reversible": false,
+"components": "V, S, M",
+"range": "100'",
+"castingTime": "3 rounds",
+"duration": "1 turn/level",
+"aoe": "1 creature/level within a 50' radius",
+"save": "Neg.",
+"damage": "",
+"description": "<ul><li>The earth rises and traps whoever the caster chooses in a rocky casing from feet to neck, holding them completely still.</li><li>The stone reaches up under the chin, so the victims cannot speak properly: not even spells with only a verbal component can be cast.</li><li>A victim breaks free in 1 round with a successful bend bars/lift gates roll. Someone outside can free a victim the same way.</li></ul><p class=\"item-ref\">The Codex · Archmagic p.33</p>",
+"source": "Archmagic p.33",
+"rolls": []
+}
+},
+{
+"name": "Protective Surroundings",
+"type": "spell",
+"img": "icons/svg/book.svg",
+"folder": "2nd level",
+"system": {
+"list": "magicuser",
+"level": 2,
+"school": "",
+"reversible": false,
+"components": "V, S, M",
+"range": "10'",
+"castingTime": "1 turn",
+"duration": "1 turn/level",
+"aoe": "10' radius",
+"save": "None",
+"damage": "",
+"description": "<ul><li>Cast on an ordinary object, which then guards the caster by throwing itself between him and any normal attack. It sits still until he is attacked, then launches itself into the air and takes the blow.</li><li>Each time it blocks an attack it saves vs. crushing blow (or acid, normal fire and so on, as fits the attack). If it fails, it is destroyed or too damaged to protect him again.</li><li>One object can block only one attack a round, so it is often wise to cast it on several objects. The object does not move with the caster: a traveler must carry it, and not in a pack or anything that holds it, since it must be free to move.</li></ul><p class=\"item-ref\">The Codex · Archmagic p.33</p>",
+"source": "Archmagic p.33",
+"rolls": []
+}
+},
+{
+"name": "Smartfire",
+"type": "spell",
+"img": "icons/svg/book.svg",
+"folder": "2nd level",
+"system": {
+"list": "magicuser",
+"level": 2,
+"school": "",
+"reversible": false,
+"components": "S, M",
+"range": "180 yards",
+"castingTime": "2 rounds",
+"duration": "Special",
+"aoe": "1 target",
+"save": "Special",
+"damage": "1d4/level (max 10d4)",
+"description": "<ul><li>A fine line of blazing fire springs from the caster&#x27;s finger when he touches the ground (or another surface) and streaks toward the target, going over or around obstacles and following the target&#x27;s movements until it strikes or the target leaves range. Only water stops it.</li><li>Because of its strange path, the target saves vs. breath weapon at -2 for half damage.</li><li>When it arrives the target is engulfed in a flash fire for 1d4 per caster level (at most 10d4), half on a save. Anything the fire crossed is scorched and keeps burning if it fails a save vs. normal fire.</li></ul><p class=\"item-ref\">The Codex · Archmagic p.33</p>",
+"source": "Archmagic p.33",
+"rolls": [
+{
+"label": "Smartfire (1d4 per level; at most 10d4: cap by hand above 10th)",
+"kind": "dmg",
+"formula": "(@L)d4",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+]
+}
+},
+{
+"name": "Earth Sympathy",
+"type": "spell",
+"img": "icons/svg/book.svg",
+"folder": "5th level",
+"system": {
+"list": "magicuser",
+"level": 5,
+"school": "",
+"reversible": false,
+"components": "V, S, M",
+"range": "0",
+"castingTime": "5 rounds",
+"duration": "1 turn/level",
+"aoe": "1/2 mile per level",
+"save": "None",
+"damage": "",
+"description": "<ul><li>The caster knows everything happening on or in the earth within range. His mind floods with sounds and images that are jumbled and incomprehensible.</li><li>With an Intelligence check at -2 he can focus on one place and see and hear what is going on there.</li></ul><p class=\"item-ref\">The Concordance Celestial · Archmagic p.35</p>",
+"source": "Archmagic p.35",
+"rolls": []
+}
+},
+{
+"name": "Gregor's Dismissal",
+"type": "spell",
+"img": "icons/svg/book.svg",
+"folder": "4th level",
+"system": {
+"list": "magicuser",
+"level": 4,
+"school": "",
+"reversible": false,
+"components": "V, S, M",
+"range": "120 yards",
+"castingTime": "4 rounds",
+"duration": "Instantaneous",
+"aoe": "100' radius",
+"save": "None",
+"damage": "",
+"description": "<ul><li>Instantly dispels shadow magic: spells that draw substance or energy from the Plane of Shadow, such as shadow monsters, demi-shadow monsters, shadow magic, demi-shadow magic, shades and shadow walk.</li><li>Beings from the Plane of Shadow in the area are banished: those of 6 hit dice or more go back to the shadow realm, those of 5 or fewer are destroyed.</li></ul><p class=\"item-ref\">The Concordance Celestial · Archmagic p.35</p>",
+"source": "Archmagic p.35",
+"rolls": []
+}
+},
+{
+"name": "Interplanar Doorway",
+"type": "spell",
+"img": "icons/svg/book.svg",
+"folder": "7th level",
+"system": {
+"list": "magicuser",
+"level": 7,
+"school": "",
+"reversible": false,
+"components": "V, S, M",
+"range": "0",
+"castingTime": "7 rounds",
+"duration": "Special",
+"aoe": "The caster",
+"save": "None",
+"damage": "",
+"description": "<ul><li>Makes a portal only the caster can see. Stepping through takes him to the Ethereal plane, a neighboring prime material plane, or one of the inner planes (elemental planes, positive and negative material planes and so on).</li><li>He can reach the Astral and outer planes, but not directly: the spell must be cast from the Ethereal plane or an inner plane.</li><li>To return he casts it again from the plane he reached (twice to come back from the outer planes).</li></ul><p class=\"item-ref\">The Concordance Celestial · Archmagic p.35</p>",
+"source": "Archmagic p.35",
+"rolls": []
+}
+},
+{
+"name": "Deep Shadows",
+"type": "spell",
+"img": "icons/svg/book.svg",
+"folder": "4th level",
+"system": {
+"list": "magicuser",
+"level": 4,
+"school": "",
+"reversible": false,
+"components": "S, M",
+"range": "5 yards/level",
+"castingTime": "4 rounds",
+"duration": "1 round/level",
+"aoe": "Special",
+"save": "None",
+"damage": "",
+"description": "<ul><li>The victim sinks into any shadow he stands on as if into quicksand, at 18&quot; a round: a halfling goes under in 2 rounds, a dwarf, elf or gnome in 3, a half-elf or human in 4.</li><li>If he has something within reach that can hold twice his weight, he can try to stop sinking with an open doors roll. Made with room to spare, he pulls free in as many rounds as he has been sinking. Made exactly, he stops sinking but rolls again each round until he makes it with room to spare (free) or fails (sinking again).</li><li>Once he is under, the air is forced from his lungs and he starts to drown: a Constitution check each round, at +0 the first round, +2 the second, +4 the third and so on. A failure means he drowns.</li></ul><p class=\"item-ref\">The Fallowmoor Scrolls · Archmagic p.37</p>",
+"source": "Archmagic p.37",
+"rolls": []
+}
+},
+{
+"name": "Lesser Shadowstrike",
+"type": "spell",
+"img": "icons/svg/book.svg",
+"folder": "2nd level",
+"system": {
+"list": "magicuser",
+"level": 2,
+"school": "",
+"reversible": false,
+"components": "V, S, M",
+"range": "10 yards",
+"castingTime": "2 rounds",
+"duration": "1 round/level",
+"aoe": "1 creature",
+"save": "Neg.",
+"damage": "",
+"description": "<ul><li>The caster can hurt a foe by attacking his shadow, with a weapon or fists; real wounds appear on the victim.</li><li>Attacks are at +5 until the target makes an Intelligence check to realize what is happening, then at +2.</li><li>Only a weapon&#x27;s non-magical damage passes through (no magical damage bonus, no poison from a dagger of venom and so on), but Strength bonuses and backstabbing apply normally.</li></ul><p class=\"item-ref\">The Fallowmoor Scrolls · Archmagic p.37</p>",
+"source": "Archmagic p.37",
+"rolls": []
+}
+},
+{
+"name": "Greater Shadowstrike",
+"type": "spell",
+"img": "icons/svg/book.svg",
+"folder": "5th level",
+"system": {
+"list": "magicuser",
+"level": 5,
+"school": "",
+"reversible": false,
+"components": "V, S, M",
+"range": "10 yards/level",
+"castingTime": "5 rounds",
+"duration": "1 round/level",
+"aoe": "1 creature",
+"save": "Neg.",
+"damage": "",
+"description": "<ul><li>As lesser shadowstrike, but anyone within reach of the target&#x27;s shadow can strike at it and hurt the victim.</li></ul><p class=\"item-ref\">The Fallowmoor Scrolls · Archmagic p.37</p>",
+"source": "Archmagic p.37",
+"rolls": []
+}
+},
+{
+"name": "Air Identity",
+"type": "spell",
+"img": "icons/svg/book.svg",
+"folder": "4th level",
+"system": {
+"list": "magicuser",
+"level": 4,
+"school": "",
+"reversible": false,
+"components": "V, S",
+"range": "0",
+"castingTime": "4 rounds",
+"duration": "2 turns/level",
+"aoe": "1 creature",
+"save": "None",
+"damage": "",
+"description": "<ul><li>The target becomes an air elemental with 12 hit dice, THAC0 9 and all the normal traits of an air elemental.</li><li>The target saves vs. spells to keep his own Intelligence and Wisdom; if he fails, he takes on an elemental&#x27;s mind.</li></ul><p class=\"item-ref\">The Lexicon Arcanus · Archmagic p.39</p>",
+"source": "Archmagic p.39",
+"rolls": []
+}
+},
+{
+"name": "Earth Identity",
+"type": "spell",
+"img": "icons/svg/book.svg",
+"folder": "4th level",
+"system": {
+"list": "magicuser",
+"level": 4,
+"school": "",
+"reversible": false,
+"components": "V, S",
+"range": "0",
+"castingTime": "4 rounds",
+"duration": "2 turns/level",
+"aoe": "1 creature",
+"save": "None",
+"damage": "",
+"description": "<ul><li>The target becomes an earth elemental with 12 hit dice, THAC0 9 and all the normal traits of an earth elemental.</li><li>The target saves vs. spells to keep his own Intelligence and Wisdom; if he fails, he takes on an elemental&#x27;s mind.</li></ul><p class=\"item-ref\">The Lexicon Arcanus · Archmagic p.39</p>",
+"source": "Archmagic p.39",
+"rolls": []
+}
+},
+{
+"name": "Fire Identity",
+"type": "spell",
+"img": "icons/svg/book.svg",
+"folder": "4th level",
+"system": {
+"list": "magicuser",
+"level": 4,
+"school": "",
+"reversible": false,
+"components": "V, S",
+"range": "0",
+"castingTime": "4 rounds",
+"duration": "2 turns/level",
+"aoe": "1 creature",
+"save": "None",
+"damage": "",
+"description": "<ul><li>The target becomes a fire elemental with 12 hit dice, THAC0 9 and all the normal traits of a fire elemental.</li><li>The target saves vs. spells to keep his own Intelligence and Wisdom; if he fails, he takes on an elemental&#x27;s mind.</li></ul><p class=\"item-ref\">The Lexicon Arcanus · Archmagic p.39</p>",
+"source": "Archmagic p.39",
+"rolls": []
+}
+},
+{
+"name": "Water Identity",
+"type": "spell",
+"img": "icons/svg/book.svg",
+"folder": "4th level",
+"system": {
+"list": "magicuser",
+"level": 4,
+"school": "",
+"reversible": false,
+"components": "V, S",
+"range": "0",
+"castingTime": "4 rounds",
+"duration": "2 turns/level",
+"aoe": "1 creature",
+"save": "None",
+"damage": "",
+"description": "<ul><li>The target becomes a water elemental with 12 hit dice, THAC0 9 and all the normal traits of a water elemental.</li><li>The target saves vs. spells to keep his own Intelligence and Wisdom; if he fails, he takes on an elemental&#x27;s mind.</li><li>Listed in the Lexicon but not described in the book; it follows air, earth and fire identity.</li></ul><p class=\"item-ref\">The Lexicon Arcanus · Archmagic p.39</p>",
+"source": "Archmagic p.39",
+"rolls": []
+}
+},
+{
+"name": "Artifact Enchantment",
+"type": "spell",
+"img": "icons/svg/book.svg",
+"folder": "9th level",
+"system": {
+"list": "magicuser",
+"level": 9,
+"school": "",
+"reversible": false,
+"components": "V, S, M",
+"range": "0",
+"castingTime": "9 turns",
+"duration": "Permanent",
+"aoe": "1 item",
+"save": "Special",
+"damage": "",
+"description": "<ul><li>The only documented spell that can enchant an artifact (there must be others). It moves the magical energy of 6 or more powerful magic items into one finely crafted item.</li><li>The whole procedure is in the journal page &quot;Making and unmaking artifacts&quot;: the item, the drained magic items (30,000 XP between them), 37 hours of meditation, the pattern of gold dust, ground stones and cinnabar, and the three saves (each drained item vs. lightning, the caster vs. death magic at -3, the new artifact vs. death magic).</li></ul><p class=\"item-ref\">The Lexicon Arcanus · Archmagic p.39</p>",
+"source": "Archmagic p.39",
+"rolls": []
+}
+}
+]

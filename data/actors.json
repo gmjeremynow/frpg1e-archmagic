@@ -1,0 +1,820 @@
+[
+{
+"name": "Estidian Estelore",
+"type": "npc",
+"img": "icons/svg/mystery-man.svg",
+"folder": null,
+"system": {
+"abilities": {
+"str": {
+"value": 11
+},
+"int": {
+"value": 18
+},
+"wis": {
+"value": 18
+},
+"dex": {
+"value": 16
+},
+"con": {
+"value": 14
+},
+"cha": {
+"value": 15
+}
+},
+"details": {
+"race": "human",
+"alignment": "Neutral Good",
+"deity": "",
+"biography": "<p>Long ago a hopeful young conjurer at the College, Estidian was called away from his schooling to serve Viscount Ephemere in his war against the renegade troll tribes of Walhore. From well-guarded wagons near the front, he and his fellows battered the trolls with destructive magic for months. Finally he, some other mages and several soldiers cast an ancient spell together that turned the troll warlords into humans; the uproar in the tribes set them against each other until none was a threat.</p><p>Back home as heroes, he and his allies could not stay put. They traveled for years and Estidian grew in power: the fall of Erith-Kol, the cleansing of the caves of Portwoard, the slaying of the beast Clanag and the safekeeping of the six Tomes of Mangers Thoughts are all traced to them. In time his skill brought a sense of responsibility. After defeating the sinister Lord Snathmat he claimed the dead lord&#x27;s manor, cleared its traps and leftovers, and set up a school, teaching two to six apprentices at a time and impressing on each the need for self-control and respect for others.</p><p>He agreed to one last quest only to save the soul of his closest comrade. The soul was freed, but the body remained, inhabited by the offending demon. Estidian bent the demon to his will and retired to the city where he first trained, buying a small, secure cottage tied extradimensionally to his old keep on the coast: he tends his gardens and chats with neighbors, then steps into his stronghold to dabble in magic. The demon Fargus, in his old comrade&#x27;s body, serves as his manservant, still under Estidian&#x27;s control but constantly abusing him verbally; Estidian ignores it, knowing the demon cannot harm him.</p><p>His health is failing. He does not wish to prolong his life as other archmages do, but he wants to pass his knowledge to someone worthy and is searching for the ideal apprentice, sending the rest on to more traditional schools. He grows impatient and may have to settle for less in hope of fulfilling his dying wish.</p><p>In his words: the world is a beautiful place full of wonder, and without the evil he has seen he could believe it a paradise. If the world would be as well off without his meddling he could die quietly, but it is not to be: he must pass on all he knows.</p><ul><li>Book stat line: AC 10, 52 hit points, THAC0 10, 1 attack, damage by weapon, move 12&quot;.</li><li>Magic resistance 0% (32% against magic-users of 31st level and below).</li><li>Proficiencies: dagger, staff. Nonweapon: agriculture, ancient history, animal handling, astrology, cooking, fire-building, heraldry, languages (ancient), reading/writing, religion, riding (land), weather sense; spellcraft as an archmage.</li><li>Weapons: +4 quarterstaff, +2 dagger of throwing.</li><li>Spells: 8 each of 1st-4th level, 7 each of 5th-9th.</li><li>Magic items: ring of protection +3, wand of paralyzation, gem of seeing, potion of extra-healing.</li><li>Special abilities: spellcraft, detect magic (100&#x27; radius). At-will spell effects: cantrip, protection from evil, read magic.</li></ul><p><em>The book gives AC 10 despite the ring of protection +3; the sheet adds the ring. By the subclass rule a 32nd level archmage has four at-will 1st level spells; the book lists three. The book&#x27;s to-hit figure (THAC0 10) comes from its own tables; the sheet uses the magic-user&#x27;s.</em></p><p class=\"item-ref\">Archmagic p.13</p>"
+},
+"classes": [
+{
+"key": "archmage",
+"level": 32,
+"xp": 8250001,
+"matrix": "",
+"save": "",
+"hitDie": 0
+}
+],
+"hp": {
+"value": 52,
+"max": 52
+},
+"ac": {
+"misc": 0,
+"override": null
+},
+"npc": {
+"role": "independent"
+}
+},
+"items": [
+{
+"name": "Quarterstaff +4",
+"type": "weapon",
+"img": "icons/svg/sword.svg",
+"system": {
+"attackType": "melee",
+"damage": {
+"sm": "1d6",
+"l": "1d6",
+"smRange": "1-6",
+"lRange": "1-6"
+},
+"speed": "4",
+"acAdj": [
+-9,
+-8,
+-7,
+-5,
+-3,
+-1,
+0,
+0,
+1,
+1,
+1
+],
+"missile": {
+"rate": "",
+"short": null,
+"medium": null,
+"long": null,
+"acAdj": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+"weight": 50.0,
+"weightText": "50",
+"source": "UA p.27-29 (weapon tables)",
+"proficient": true,
+"equipped": true,
+"magic": {
+"hit": 4,
+"dmg": 4,
+"vs": []
+},
+"description": "",
+"rolls": []
+}
+},
+{
+"name": "Dagger of Throwing +2",
+"type": "weapon",
+"img": "icons/svg/sword.svg",
+"system": {
+"attackType": "both",
+"damage": {
+"sm": "1d4",
+"l": "1d3",
+"smRange": "1-4",
+"lRange": "1-3"
+},
+"speed": "2",
+"acAdj": [
+-4,
+-4,
+-3,
+-3,
+-2,
+-2,
+0,
+0,
+1,
+1,
+3
+],
+"missile": {
+"rate": "2",
+"short": 1,
+"medium": 2,
+"long": 3,
+"acAdj": [
+-7,
+-6,
+-5,
+-4,
+-3,
+-2,
+-1,
+-1,
+0,
+0,
+1
+]
+},
+"weight": 10.0,
+"weightText": "10",
+"source": "UA p.27-29 (weapon tables)",
+"proficient": true,
+"equipped": true,
+"magic": {
+"hit": 2,
+"dmg": 2,
+"vs": []
+},
+"description": "",
+"rolls": []
+}
+},
+{
+"name": "Ring of Protection",
+"type": "magic",
+"img": "icons/svg/circle.svg",
+"system": {
+"source": "DMG",
+"xp": "2,000-4,000",
+"gpValue": "10,000-20,000",
+"category": "ring",
+"usable": "",
+"description": "<p>Improves the wearer’s armor class and saving throws against all forms of attack: a +1 ring improves AC by 1 (say from 10 to 9) and gives +1 on saving throws. It works together with all other magical protection items, except:</p><ol><li>It does not improve armor class if magical armor is worn, though it still adds to saving throws.</li><li>Several rings of protection on the same person, or in the same area, do not combine; only one works (the strongest, if they differ), so two +2 rings are still only +2.</li></ol><p>Roll for the ring’s value:</p><p class=\"rows\">01-70 +1<br>71-82 +2<br>83 +2, 5’ radius protection<br>84-90 +3<br>91 +3, 5’ radius protection<br>92-97 +4 on AC, +2 on saving throws<br>98-00 +6 on AC, +1 on saving throws</p><p>The 5’ radius bonus applies to all creatures within that circle, but only to their saving throws; only the wearer gains the armor class bonus.</p><p class=\"item-ref\">Experience points 2,000-4,000 · Sale value 10,000-20,000 gp · DMG C, UA III.C</p>",
+"protection": {
+"kind": "ring",
+"ac": 3,
+"save": 3
+},
+"rolls": [
+{
+"label": "Bonus",
+"kind": "table",
+"formula": "",
+"save": "",
+"each": "",
+"fn": "Determine type (when found)",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "1d100",
+"rows": [
+{
+"lo": 1,
+"hi": 70,
+"text": "+1",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 71,
+"hi": 82,
+"text": "+2",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 83,
+"hi": 83,
+"text": "+2, 5' radius protection",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 84,
+"hi": 90,
+"text": "+3",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 91,
+"hi": 91,
+"text": "+3, 5' radius protection",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 92,
+"hi": 97,
+"text": "+4 on AC, +2 on saving throws",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 98,
+"hi": 100,
+"text": "+6 on AC, +1 on saving throws",
+"formula": "",
+"kind": ""
+}
+]
+}
+}
+],
+"weightSource": "derived",
+"weight": 3,
+"weightRef": "DMG p.225 jewelry, small 1-5 (midpoint)",
+"equipped": true
+}
+},
+{
+"name": "Wand of Paralyzation",
+"type": "magic",
+"img": "icons/svg/lightning.svg",
+"system": {
+"source": "DMG",
+"xp": "3,500",
+"gpValue": "25,000",
+"category": "wand",
+"usable": "M",
+"description": "<p>Shoots a thin bluish ray up to 6”. It stops at the first creature it touches (so only 1 target per round), which must save versus wands or be rigidly immobile for 5-20 rounds; a successful save means the ray missed. Each use takes 3 segments and 1 charge, once per round. It can be recharged.</p><p class=\"item-ref\">Experience points 3,500 · Sale value 25,000 gp · DMG D, UA III.D.2</p>",
+"charges": {
+"value": 0,
+"max": 0
+},
+"rolls": [
+{
+"label": "Charges when found",
+"kind": "num",
+"formula": "101-1d20",
+"save": "",
+"each": "",
+"fn": "Determine type (when found)",
+"charges": 0,
+"note": "100 charges minus d20−1 (DMG p.132).",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Paralyzed (rounds)",
+"kind": "dur",
+"formula": "5d4",
+"save": "",
+"each": "",
+"fn": "Ray",
+"charges": 1,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"weightSource": "derived",
+"weight": 30,
+"weightRef": "DMG p.225 wand, leather case (bone case 60, box 80)",
+"equipped": true
+}
+},
+{
+"name": "Gem of Seeing",
+"type": "magic",
+"img": "icons/svg/aura.svg",
+"system": {
+"source": "DMG",
+"xp": "2,000",
+"gpValue": "25,000",
+"category": "misc",
+"usable": "",
+"description": "<p>A finely cut and polished stone, normally indistinguishable from an ordinary jewel, though detect magic reveals its dweomer. Looking through it reveals all hidden, illusory, invisible, astral, ethereal or out of phase things within viewing range. It is slow, tedious work: range is 30” for a quick scan looking only for large, obvious objects, or 10” to see small things; a quick scan of a 200’ square area takes 1 round, a careful look at a 100’ square area 2 rounds. Each time it is used there is a 5% chance the viewer sees a hallucination, sees something that is not there, or sees through something real as if it were an illusion.</p><p class=\"item-ref\">Experience points 2,000 · Sale value 25,000 gp · DMG E3, UA III.E.3</p>",
+"rolls": [],
+"weightSource": "derived",
+"weight": 3,
+"weightRef": "DMG p.225 gem 1-5 (midpoint)",
+"equipped": true
+}
+},
+{
+"name": "Potion of Extra-Healing",
+"type": "magic",
+"img": "icons/svg/acid.svg",
+"system": {
+"source": "DMG",
+"xp": "400",
+"gpValue": "800",
+"category": "potion",
+"usable": "",
+"description": "<p>Restores 6-27 (3d8 + 3) hit points of damage when the whole potion is drunk, or 1-8 hit points for each one-third of the potion.</p><p class=\"item-ref\">Experience points 400 · Sale value 800 gp · DMG A, UA III.A</p>",
+"heal": "3d8+3",
+"healThird": "1d8",
+"healTarget": "self",
+"charges": {
+"value": 3,
+"max": 3
+},
+"rolls": [],
+"weightSource": "derived",
+"weight": 25,
+"weightRef": "DMG p.225 potion bottles",
+"equipped": true
+}
+}
+]
+},
+{
+"name": "Morphidius",
+"type": "npc",
+"img": "icons/svg/mystery-man.svg",
+"folder": null,
+"system": {
+"abilities": {
+"str": {
+"value": 14
+},
+"int": {
+"value": 18
+},
+"wis": {
+"value": 17
+},
+"dex": {
+"value": 17
+},
+"con": {
+"value": 15
+},
+"cha": {
+"value": 11
+}
+},
+"details": {
+"race": "human",
+"alignment": "Neutral Evil",
+"deity": "",
+"biography": "<p>An abomination of humanity whose appearance is no longer human: his form is fairly normal, but dealings with powerful fiends and the failure of hurried spells have scarred him. Seeking the support of demon lords for his plan of world domination, he was asked for the soul of a virtuous maiden-warrior. When he failed to deliver it the lords took his eyes and fingers and gave him tiny creatures of the Infernus in their place: the little fiends ride his knuckles as mock digits and sit in his empty eye sockets, whispering descriptions of all that lies before him. By the pact they must serve as normal body parts, and they hamper him not at all.</p><p>He began as the fawning apprentice of Laxlor, a court wizard who fell out of royal favor; offered his master&#x27;s place, Morphidius murdered him in the king&#x27;s name. Patiently nurturing the king&#x27;s trust, he became unofficially a very powerful man, feeding the king&#x27;s ambition to unite the lands under one strong ruler while fanning his paranoia until the king executed his own senior officials.</p><p>Then he failed his first casting of a minor archmagic, an attempt to destroy all the champions of the neighboring lands in one blow. The backlash left him disfigured and distracted, and several nobles drove him from the stronghold.</p><p>Hiding in the Legorum mountains, he plotted the kingdom&#x27;s downfall for years, meddling with other powerful mages and priests and attacking the united lords with magic and armies, always failing. At last he withdrew to immerse himself in his art; isolation and his tampering with primal forces slowly drove him mad, though his arcane genius survived.</p><p>Scrying, he learned of a long-sealed gateway to the infernal realms and of the return of the Knighthood of Ages, long thought destroyed. He gathered skilled assassins and a legion of mercenaries to destroy the Knights, and devised an archmagic to control any being that passes through such a gate. It needed an immense source of divine energy: the city of the old gods in the clouds, built of the gods&#x27; own essence, which travels a long but regular course over the lands. Days before the Knights would have captured him, he moved himself and his work to the cloud city, whose essence will power his spell. Now he waits for the stars to align and the city to pass over the thrice-sealed gate, his renewed assassins ready to stop the Knights and anyone else in his way.</p><ul><li>Book stat line: AC 10, 59 hit points, THAC0 11, 1 attack, damage by weapon, move 12&quot;.</li><li>Magic resistance 0% (29% against magic-users of 28th level and below).</li><li>Proficiencies: dagger, dart.</li><li>Weapons: +2 dagger of venom, +3 darts of venom (4).</li><li>Spells: 7 each of 1st-4th level, 6 each of 5th-9th.</li><li>Magic items: bracers of defense (AC 3), staff of the magi, amulet of life protection, mirror of mental prowess, efreeti bottle, ring of elemental command.</li><li>Special abilities: spellcraft, detect magic (100&#x27; radius). At-will spell effects: magic missile, charm person, chill touch.</li></ul><p><em>The book gives AC 10 despite the bracers of defense (AC 3); the sheet uses the bracers. The darts of venom are not described in the book; the sheet treats them as +3 darts that poison like a dagger of venom. The book&#x27;s to-hit figure (THAC0 11) comes from its own tables; the sheet uses the magic-user&#x27;s.</em></p><p class=\"item-ref\">Archmagic p.14</p>"
+},
+"classes": [
+{
+"key": "archmage",
+"level": 29,
+"xp": 7125001,
+"matrix": "",
+"save": "",
+"hitDie": 0
+}
+],
+"hp": {
+"value": 59,
+"max": 59
+},
+"ac": {
+"misc": 0,
+"override": null
+},
+"npc": {
+"role": "independent"
+}
+},
+"items": [
+{
+"name": "Dagger of Venom +2",
+"type": "weapon",
+"img": "icons/svg/sword.svg",
+"system": {
+"attackType": "both",
+"damage": {
+"sm": "1d4",
+"l": "1d3",
+"smRange": "1-4",
+"lRange": "1-3"
+},
+"speed": "2",
+"acAdj": [
+-4,
+-4,
+-3,
+-3,
+-2,
+-2,
+0,
+0,
+1,
+1,
+3
+],
+"missile": {
+"rate": "2",
+"short": 1,
+"medium": 2,
+"long": 3,
+"acAdj": [
+-7,
+-6,
+-5,
+-4,
+-3,
+-2,
+-1,
+-1,
+0,
+0,
+1
+]
+},
+"weight": 10.0,
+"weightText": "10",
+"source": "UA p.27-29 (weapon tables)",
+"proficient": true,
+"equipped": true,
+"magic": {
+"hit": 2,
+"dmg": 2,
+"vs": []
+},
+"description": "",
+"rolls": []
+}
+},
+{
+"name": "Darts of Venom +3",
+"type": "weapon",
+"img": "icons/svg/sword.svg",
+"system": {
+"attackType": "missile",
+"damage": {
+"sm": "1d3",
+"l": "1d2",
+"smRange": "1-3",
+"lRange": "1-2"
+},
+"speed": "",
+"acAdj": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+],
+"missile": {
+"rate": "3",
+"short": 1.5,
+"medium": 3,
+"long": 4.5,
+"acAdj": [
+-7,
+-6,
+-5,
+-4,
+-3,
+-2,
+-1,
+0,
+1,
+0,
+1
+]
+},
+"weight": 5.0,
+"weightText": "5",
+"source": "UA p.27-29 (weapon tables)",
+"proficient": true,
+"equipped": true,
+"magic": {
+"hit": 3,
+"dmg": 3,
+"vs": []
+},
+"description": "",
+"rolls": [],
+"quantity": 4
+}
+},
+{
+"name": "Bracers of Defense",
+"type": "magic",
+"img": "icons/svg/aura.svg",
+"system": {
+"source": "DMG",
+"xp": "500*",
+"gpValue": "3,000*",
+"category": "misc",
+"usable": "",
+"description": "<p>Look like some sort of wrist or arm guards, and give an armor class as good as wearing armor and using a shield. They do not work if armor is actually worn, but they do work together with other magical protection items. Roll for the armor class they give:</p><p class=\"rows\">01-05 8<br>06-15 7<br>16-35 6<br>36-50 5<br>51-70 4<br>71-85 3<br>86-00 2</p><p class=\"item-ref\">Experience points 500* · Sale value 3,000* gp · DMG E1, UA III.E.1</p>",
+"protection": {
+"kind": "bracers",
+"ac": 3,
+"save": 0
+},
+"rolls": [],
+"weightSource": "derived",
+"weight": 1,
+"weightRef": "OSRIC 3 PG p.74: bracer, leather 0.1 lb carried (0 worn)",
+"equipped": true
+}
+},
+{
+"name": "Staff of the Magi",
+"type": "magic",
+"img": "icons/svg/lightning.svg",
+"system": {
+"source": "DMG",
+"xp": "15,000",
+"gpValue": "75,000",
+"category": "staff",
+"usable": "M",
+"description": "<p>A walking arsenal of spell powers and other functions.</p><ul><li><strong>No charge:</strong> detect magic, enlarge, hold portal, light, protection from evil/good.</li><li><strong>1 charge each:</strong> invisibility, fireball, knock, lightning bolt, pyrotechnics, ice storm, web, wall of fire, dispel magic, passwall.</li><li><strong>2 charges each:</strong> whirlwind (identical to a djinni’s, q.v.); conjure elemental (1 elemental, q.v., of each type per day, each of 8 hit dice); plane travel (like the psionic ability probability travel, q.v., but only to the various planes); telekinesis (also at 8th level, so 200 pounds maximum).</li></ul><p>It adds +2 to all saving throws versus magic.</p><p><strong>Absorbing spells:</strong> it can absorb magic-user spell energy aimed at its wielder; this is the only way to recharge it. Absorbed levels only recharge the staff and cannot be redirected at once, so absorbing is the wielder’s only action that round. The staff does not tell the wielder how many spell levels are coming at him (unlike a rod of absorption), so absorbing is risky: if it takes in energy beyond its charge limit, it explodes as if a retributive strike had been made.</p><p><strong>Retributive strike:</strong> deliberately breaking the staff, which the magic-user must declare. All the spell energy in it is released in a globe of 3” radius. Creatures within 1” take 8 times the number of spell levels of energy (1 to 25) in damage; those 1”-2” away take 6 × levels; those 2”-3” away take 4 × levels. A successful save versus magic halves the damage. The magic-user who breaks it has a 50% chance of plane travelling to another plane of existence; otherwise the explosion totally destroys him or her. Only this staff and the staff of power can make a retributive strike.</p><p class=\"item-ref\">Experience points 15,000 · Sale value 75,000 gp · DMG D, UA III.D</p>",
+"charges": {
+"value": 0,
+"max": 0
+},
+"rolls": [
+{
+"label": "Charges when found",
+"kind": "num",
+"formula": "26-1d6",
+"save": "",
+"each": "",
+"fn": "Determine type (when found)",
+"charges": 0,
+"note": "25 charges minus d6−1 (DMG p.132).",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Fireball",
+"kind": "dmg",
+"formula": "8d6",
+"save": "half",
+"each": "",
+"fn": "Fireball",
+"charges": 1,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Lightning bolt",
+"kind": "dmg",
+"formula": "8d6",
+"save": "half",
+"each": "",
+"fn": "Lightning bolt",
+"charges": 1,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Ice storm (hail)",
+"kind": "dmg",
+"formula": "3d10",
+"save": "",
+"each": "",
+"fn": "Ice storm",
+"charges": 1,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Wall of fire (8th level)",
+"kind": "dmg",
+"formula": "2d6+8",
+"save": "",
+"each": "",
+"fn": "Wall of fire",
+"charges": 1,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Retributive strike (8, 6 or 4 × spell levels)",
+"kind": "dmg",
+"formula": "",
+"save": "half",
+"each": "",
+"fn": "Retributive strike",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "Spell levels of energy in the staff",
+"choices": [
+{
+"label": "Within 1\"",
+"formula": "8*@X",
+"rows": []
+},
+{
+"label": "1\" to 2\"",
+"formula": "6*@X",
+"rows": []
+},
+{
+"label": "2\" to 3\"",
+"formula": "4*@X",
+"rows": []
+}
+],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"weightSource": "derived",
+"weight": 100,
+"weightRef": "DMG p.225 staff",
+"equipped": true
+}
+},
+{
+"name": "Amulet of Life Protection",
+"type": "magic",
+"img": "icons/svg/aura.svg",
+"system": {
+"source": "DMG",
+"xp": "5,000",
+"gpValue": "20,000",
+"category": "misc",
+"usable": "",
+"description": "<p>A pendant or brooch that guards the soul. The wearer cannot be possessed by magic jar or any similar mental attack, including demonic or diabolic means, and is not harmed by the psionic attack modes psionic blast or psychic crush. If the wearer is killed, the soul enters the amulet and is protected for 7 full days, then goes to the plane of its alignment. If the amulet is destroyed during those 7 days, the soul is utterly and permanently annihilated.</p><p class=\"item-ref\">Experience points 5,000 · Sale value 20,000 gp · DMG E1, UA III.E.1</p>",
+"rolls": [],
+"weightSource": "derived",
+"weight": 3,
+"weightRef": "DMG p.225 jewelry, small 1-5 (midpoint)",
+"equipped": true
+}
+},
+{
+"name": "Mirror of Mental Prowess",
+"type": "magic",
+"img": "icons/svg/aura.svg",
+"system": {
+"source": "DMG",
+"xp": "5,000",
+"gpValue": "50,000",
+"category": "misc",
+"usable": "",
+"description": "<p>Looks like an ordinary mirror, typically 5’ × 2’. An owner who knows the proper commands can make it:</p><ol><li>read the thoughts of any creature reflected in it, even in an unknown language;</li><li>scry like a crystal ball with clairaudience, even into other planes if the viewer knows enough about them;</li><li>serve as a portal to other places (possibly other planes too, at the DM’s option): scry the place first, then step through. An invisible area stays on the “other side”, and users can return if they can find the right spot. (Creatures being scried can step through too if they find it!);</li><li>once per week, answer one short question briefly about a creature whose image is shown in it.</li></ol><p class=\"item-ref\">Experience points 5,000 · Sale value 50,000 gp · DMG E4, UA III.E.4</p>",
+"rolls": [],
+"weightSource": "derived",
+"weight": 5,
+"weightRef": "DMG p.225 mirror (DMG/UA: resembles a normal mirror)",
+"equipped": true
+}
+},
+{
+"name": "Efreeti Bottle",
+"type": "magic",
+"img": "icons/svg/aura.svg",
+"system": {
+"source": "DMG",
+"xp": "9,000",
+"gpValue": "45,000",
+"category": "misc",
+"usable": "",
+"description": "<p>Usually made of brass or bronze, with a lead stopper bearing special seals, and often with a thin trail of smoke coming from it. When opened, the efreeti comes out in 1 segment. 10% of the time it is insane and attacks immediately; 10% of the time it will only grant 3 wishes; the other 80% of the time it serves normally (see MM).</p><p class=\"item-ref\">Experience points 9,000 · Sale value 45,000 gp · DMG E2, UA III.E.2</p>",
+"rolls": [
+{
+"label": "Efreeti",
+"kind": "table",
+"formula": "",
+"save": "",
+"each": "",
+"fn": "Determine type (when found)",
+"charges": 0,
+"note": "The DMG gives 10% insane, 10% three wishes, 80% normal; the order on the d% is the system's.",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "1d100",
+"rows": [
+{
+"lo": 1,
+"hi": 10,
+"text": "insane: attacks immediately",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 11,
+"hi": 20,
+"text": "grants only 3 wishes",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 21,
+"hi": 100,
+"text": "serves normally",
+"formula": "",
+"kind": ""
+}
+]
+}
+}
+],
+"weightSource": "derived",
+"weight": 60,
+"weightRef": "DMG p.225 bottles, flagons (DMG names the decanter)",
+"equipped": true
+}
+},
+{
+"name": "Ring of Elemental Command",
+"type": "magic",
+"img": "icons/svg/circle.svg",
+"system": {
+"source": "DMG",
+"xp": "5,000",
+"gpValue": "25,000",
+"category": "ring",
+"usable": "",
+"description": "<p>The 4 types (air, earth, fire, water) are very powerful. Each looks like a lesser ring (given below) but has other powers, plus these common properties:</p><ol><li>Elementals of the ring’s plane cannot come within 5’ of the wearer or attack him or her. Or the wearer may give up this protection and try to charm the elemental (saving throw at −2). If the charm fails, the protection is lost and no further charm attempt is possible, but the secondary properties below still work against the elemental.</li><li>Creatures of the ring’s plane, other than normal elementals, attack the wearer at −1 “to hit”; the wearer takes −1 per hit die of damage from them and saves at +2 against their attacks; the wearer attacks them at +4 “to hit” (or −4 on the elemental creature’s saving throw) and does +6 damage (total, not per die), adjusted by any other bonuses and/or penalties. Any weapon the wearer uses can hit elementals or elemental creatures even if not magical.</li><li>The wearer can talk with the elementals or elemental creatures of the ring’s plane. They recognize the ring and will at least show healthy respect. If their alignment is opposed, this becomes fear if the wearer is strong, or hatred and a desire to kill if the wearer is weak.</li><li>The owner suffers a saving throw penalty: Air −2 vs. fire; Earth −2 vs. petrification; Fire −2 vs. water or cold; Water −2 vs. lightning/electricity.</li><li>Only one power (major or minor) of the ring can be in use at a time.</li></ol><p><strong>Air:</strong> gust of wind (once per round); fly; wall of force (once per day); control winds (once per week); invisibility. It looks like nothing more than an invisibility ring until a certain condition is met (such as having it blessed, slaying an air elemental, or whatever the DM decides is needed to unlock its full power).</p><p><strong>Earth:</strong> stone tell (once per day); passwall (twice per day); wall of stone (once per day); stone to flesh (twice per week); move earth (once per week); feather fall. It looks like a ring of feather falling until the condition is met.</p><p><strong>Fire:</strong> burning hands (once per turn); pyrotechnics (twice per day); wall of fire (once per day); flame strike (twice per week); fire resistance. It looks like a ring of fire resistance until the condition is met.</p><p><strong>Water:</strong> purify water; create water (once per day); water breathing (5’ radius); wall of ice (once per day); airy water; lower water (twice per week); part water (twice per week); water walking. It looks like a ring of water walking until the condition is met.</p><p>The powers work at 12th level of experience, or the minimum level for the equivalent spell if higher, for range, duration and area. The additional powers take only 5 segments to use.</p><p class=\"item-ref\">Experience points 5,000 · Sale value 25,000 gp · DMG C, UA III.C</p>",
+"rolls": [],
+"weightSource": "derived",
+"weight": 3,
+"weightRef": "DMG p.225 jewelry, small 1-5 (midpoint)",
+"equipped": true
+}
+}
+]
+}
+]

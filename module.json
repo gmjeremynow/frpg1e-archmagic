@@ -1,0 +1,24 @@
+{
+  "id": "frpg1e-archmagic",
+  "title": "Archmagic for 1e FRPG",
+  "description": "The Archmagic Gamemaster Sourcebook (Mayfair Games Role Aids, 1993) restated in plain words for 1E Fantasy RPG: the archmage class for magic-users of 18th level and up (to 35th), with its spell progression, benefits and an Archmage tab; ten artifacts; four grimoires and their new spells; the twenty 10th-15th level archmagic rituals; two sample archmages; and the rules for artifacts, grimoires and archmagic research. Turn it on or off in Manage Modules.",
+  "version": "0.1.0",
+  "compatibility": { "minimum": "14", "verified": "14" },
+  "authors": [ { "name": "Jeremy Clifford" } ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "frpg1e",
+        "type": "system",
+        "compatibility": { "minimum": "0.38.0" },
+        "manifest": "https://github.com/gmjeremynow/frpg1e/releases/latest/download/system.json"
+      }
+    ]
+  },
+  "esmodules": [ "scripts/archmagic.mjs" ],
+  "styles": [ "styles/archmagic.css" ],
+  "library": false,
+  "url": "https://github.com/gmjeremynow/frpg1e-archmagic",
+  "manifest": "https://github.com/gmjeremynow/frpg1e-archmagic/releases/latest/download/module.json",
+  "download": "https://github.com/gmjeremynow/frpg1e-archmagic/releases/download/v0.1.0/frpg1e-archmagic.zip"
+}

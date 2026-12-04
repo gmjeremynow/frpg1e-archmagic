@@ -1,0 +1,1571 @@
+[
+{
+"name": "The Bastion",
+"type": "armor",
+"img": "icons/svg/shield.svg",
+"system": {
+"kind": "armor",
+"baseAC": 3,
+"shieldBonus": 0,
+"magic": 4,
+"bulk": "bulky",
+"weight": 450,
+"baseMove": 6,
+"equipped": false,
+"source": "Archmagic p.18",
+"thiefArmor": "platemail",
+"description": "<p><em>A massive suit of armor forged from iron plates half an inch thick, bolted with steel and inlaid with silver runes over most of its surface. A dwarven wizard forged it out of an earth elemental and bound the creature&#x27;s spirit into the armor.</em></p><ul><li>Putting it on: a warrior of 9th level or higher must command the spirit, in dwarven, to wake and receive him. Otherwise nothing short of a wish lets anyone put it on.</li><li>Armor class as plate mail +4.</li><li>It takes half of all physical damage done to the wearer. The armor has 125 hit points and regains 5 a round. If they run out, it collapses back into the earth and stone it was forged from.</li><li>The elemental moves the armor along with the wearer and amplifies his actions: he has the equivalent of 23 Strength while he wears it.</li><li>An arbalest in the shoulder fires once a round on top of the wearer&#x27;s own attacks, with THAC0 11: +2 bolts for 2d6. It never needs reloading.</li><li>Its spiked gauntlets are +2 weapons for 2d4 damage plus the Strength bonus.</li><li>It keeps fighting while the wearer is unconscious, stopping when it runs out of opponents or the wearer dies: THAC0 11, one attack a round with both mailed fists.</li><li>The danger is the living spirit inside. Now and then the elemental decides it wants something and tries to wander off. A wearer may save vs. spells to keep it under control. Its desires are rare but strange: in the book&#x27;s tale it tore through a guard and burrowed through a castle wall to soak up a lump of sandstone at the foot of a well.</li></ul><p><strong>Appearance.</strong> A huge rune-covered iron suit, like a monstrous mannequin.</p><p class=\"item-ref\">Archmagic p.18</p>",
+"gpValue": "",
+"xp": "",
+"rolls": [
+{
+"label": "Shoulder arbalest (+2 bolt)",
+"kind": "dmg",
+"formula": "2d6+2",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Spiked gauntlet (+2, add Strength)",
+"kind": "dmg",
+"formula": "2d4+2",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Spirit wanders off: save vs. spells to hold it",
+"kind": "other",
+"formula": "1d20",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+]
+},
+"folder": "Artifacts"
+},
+{
+"name": "The Crystalline Matrix",
+"type": "magic",
+"img": "icons/svg/lightning.svg",
+"system": {
+"source": "Archmagic p.19",
+"xp": "",
+"gpValue": "",
+"category": "staff",
+"usable": "",
+"description": "<p><em>A multifaceted staff of a material like diamond, grown slowly over several decades as an efficient conduit for magical energy: a focus for mortal wizards.</em></p><ul><li>Only a magic-user of 9th level or higher with Intelligence 17+ and Wisdom 15+ can use it. Anyone else who tries is struck by a feeblemind spell and permanently loses 1 level (only a full wish restores it).</li><li>Faster memorizing: spells are memorized at 1 minute per level of the spell.</li><li>Faster recovery: no rest is needed before memorizing spells.</li><li>Recall: no spell book is needed to memorize a spell the wielder has already learned.</li><li>Retention: after casting any spell, the wielder may save vs. spells with a penalty equal to the spell&#x27;s level to keep it in memory (a 3rd level spell: save at -3).</li><li>Echoes: the staff holds memories of past wielders. Sometimes the wielder learns to talk with one or more of them and use them as advisors (they never cast spells). Examples: Arovon the White, a scholar glad to advise; Betral Madrigorik, a selfish, amoral rogue wizard who wants the wielder to bring him back from the staff&#x27;s limbo; Vodor Ebonhearth, an evil but personable sorcerer of necromancy and demonology, buried with the staff; and the Guardian, Vodor&#x27;s apprentice, who used it only to keep it from people like his master and rarely speaks, but when he does it matters.</li><li>Risk: after every 10 uses of its powers the wielder saves vs. death magic. A failure means a subtle personality change. After 5 failures in a row he is possessed by one of the past wielders for as many days as he missed the last save by.</li></ul><p><strong>Appearance.</strong> A long, many-faceted crystal staff.</p><p class=\"item-ref\">Archmagic p.19</p>",
+"rolls": [
+{
+"label": "Save to keep a cast spell (penalty = spell level)",
+"kind": "other",
+"formula": "1d20",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Every 10 uses: save vs. death magic",
+"kind": "other",
+"formula": "1d20",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"folder": "Artifacts"
+},
+{
+"name": "The Hammer Resounding",
+"type": "weapon",
+"img": "icons/svg/sword.svg",
+"system": {
+"attackType": "both",
+"damage": {
+"sm": "5d6",
+"l": "5d6",
+"smRange": "5-30",
+"lRange": "5-30"
+},
+"speed": "4",
+"acAdj": [
+0,
+0,
+0,
+1,
+0,
+1,
+0,
+0,
+0,
+0,
+0
+],
+"missile": {
+"rate": "1",
+"short": 1,
+"medium": 2,
+"long": 3,
+"acAdj": [
+-4,
+-3,
+-2,
+-1,
+0,
+0,
+0,
+0,
+0,
+0,
+1
+]
+},
+"weight": 50.0,
+"weightText": "50",
+"source": "Archmagic p.20",
+"proficient": true,
+"equipped": false,
+"description": "<p><em>A war hammer of living metal that remembers everything its wielders have lived through.</em></p><ul><li>Made for Strength 23 or more. Weaker wielders take -1 to hit for each point under 23, at most -5.</li><li>A +4 weapon that does 5d6 damage.</li><li>Against fortifications each blow does structural damage as a battering ram.</li><li>It destroys any item that crushing can break in one blow. Only magical objects get a save, at -2.</li><li>Each hit destroys the victim&#x27;s armor or shield (wielder&#x27;s choice); magical armor and shields save at -2.</li><li>Its memories teach warriors: fighters of 6th level or lower earn triple experience while fighting with it, 7th to 12th level double.</li><li>Once a day the wielder can strike the earth with it. He loses 2 Strength and 2 Constitution for 3 days, and his maximum hit points are halved for an hour. The tremors act as an earthquake spell cast by an 18th level cleric, and a torrent of debris rains down as a meteor swarm cast by a 20th level magic-user.</li><li>The metal has ambitions of its own. If the wielder does not fight in melee regularly, it enters his dreams and plants suggestions while he is awake to lure him back to battle (as a sending in dreams and the suggestion spell).</li></ul><p><strong>Appearance.</strong> A great war hammer with a spike on the back of its head.</p><p class=\"item-ref\">Archmagic p.20</p>",
+"gpValue": "",
+"xp": "",
+"rolls": [
+{
+"label": "Hammer Resounding (+4, add Strength)",
+"kind": "dmg",
+"formula": "5d6+4",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"magic": {
+"hit": 4,
+"dmg": 4,
+"vs": []
+}
+},
+"folder": "Artifacts"
+},
+{
+"name": "Life's Wellspring",
+"type": "magic",
+"img": "icons/svg/eye.svg",
+"system": {
+"source": "Archmagic p.21",
+"xp": "",
+"gpValue": "",
+"category": "artifact",
+"usable": "",
+"description": "<p><em>A fragile sphere of finely blown glass full of water, with 24 glyphs engraved around it. Looked at closely, tiny organisms swirl in the water. It was made to create rivers in vast, barren lands; many legendary rivers that flow uphill or along impossible courses began with it.</em></p><ul><li>Preparing the course: start where the river should end (a sea, delta or other large body of water), clear a small patch of ground, inscribe a copy of one of the sphere&#x27;s glyphs and anoint it with a drop of your own blood in a brief ceremony. Travel along the intended course, stopping now and then to inscribe a new glyph, until reaching the river&#x27;s source. There inscribe the last glyph and, instead of anointing it, smash the sphere on it.</li><li>Water pours out, growing in volume, and flows from glyph to glyph whatever the lay of the land until it reaches its destination. Then the sphere reforms and can be taken up again; the river keeps flowing.</li><li>Within 24 hours the spring is a large stream, with fish and plants growing in it. Within 2 days it is a small river with plants along its banks, has reached its destination, and the sphere reforms. Within 1 week it is a large river, the banks come alive with plants for 100 yards, and animals come to drink and graze. Within 1 month the river is stable, its banks rich and fertile for a mile, and animals settle there.</li><li>Broken by accident or without the glyphs, the water still pours out but follows a natural course, perhaps flooding inhabited land, until it reaches a river or sea.</li><li>It is as fragile as an egg (it saves as ordinary glass if jostled). Broken in an enclosed room, the water fills a quarter of the room in one turn, half in two and all of it in four, whatever the room&#x27;s size. If the room has no opening larger than 1 foot square, the flow stops and the sphere reforms, so closing doors and windows contains an accident. Otherwise it flows on until it reaches a large body of water.</li></ul><p><strong>Appearance.</strong> A glass globe of water, engraved with glyphs, with tiny creatures swirling inside.</p><p class=\"item-ref\">Archmagic p.21</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"folder": "Artifacts"
+},
+{
+"name": "The Lode Arcane",
+"type": "magic",
+"img": "icons/svg/eye.svg",
+"system": {
+"source": "Archmagic p.22",
+"xp": "",
+"gpValue": "",
+"category": "artifact",
+"usable": "",
+"description": "<p><em>A cracked, pitted crescent of stone bound in metal and wire: a magical storage battery so vast it can power archmagic spells. It is said to be hewn from the very stone magic sprang from, attuned to all the natural magic of the world, and no spell affects it.</em></p><ul><li>Its slightest touch can drain all magic. Anyone who picks it up saves vs. rods, staves and wands at -4 or is cleansed of magical potential: a non-caster may never become a magic-user or cast any kind of spell (magic items still work for him); a magic-user drops to 0 level and can never practice magic again. Nothing reverses this, not even a wish. A character who makes the save never needs to fear touching it again.</li><li>It ages its holder at twice the normal rate, with no save, as long as he holds or carries it.</li><li>Any magic item touched to it is permanently drained and useless; artifacts and relics may save vs. lightning at -2.</li><li>Any item drained or out of charges (unless the Lode drained it) is recharged by touching it. Each charge restored calls for a save vs. lightning at a cumulative -1, or the item burns out.</li><li>Detect magic out to 1 mile. As the holder attunes to it, a Wisdom check tells him the exact nature of the magic: the first check is at -10, improving by 1 for each week he has held or carried it.</li><li>A magic-user holding it casts spells without verbal, somatic or material components; the Lode supplies the magic. Nothing else about the spell changes (casting time, duration and so on).</li><li>Archmagic: it can replace any material component that serves no specific purpose and is simply destroyed in the casting, and it prevents side effects (such as the loss of ability scores), though not backfires.</li><li>Charging it for an archmagic is devastating: it drains all magic within 10 miles (best done somewhere deserted), and every archmage in the hemisphere knows it happened, though perhaps not where. Magic items there are drained for good (artifacts and relics save vs. disintegration), and so are spellcasters as above; archmages save vs. death magic to keep their power. Magical creatures save vs. death magic or are destroyed; those who save live but become completely non-magical freaks. Clerics are wiped clean of their spells too, but that can be undone by the blessing of a cleric of 12th level or higher, or by their deity.</li></ul><p><strong>Appearance.</strong> A cracked crescent of stone bound in metal and wire.</p><p class=\"item-ref\">Archmagic p.22</p>",
+"rolls": [
+{
+"label": "Picking it up: save vs. rods, staves and wands at -4",
+"kind": "other",
+"formula": "1d20",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Attunement: Wisdom check (-10, +1 a week)",
+"kind": "other",
+"formula": "1d20",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"folder": "Artifacts"
+},
+{
+"name": "The Mantle Immortal",
+"type": "magic",
+"img": "icons/svg/eye.svg",
+"system": {
+"source": "Archmagic p.23",
+"xp": "",
+"gpValue": "",
+"category": "artifact",
+"usable": "",
+"description": "<p><em>A cloak that gives its master godlike power. Its origin is a mystery, but it is believed the gods made it to test mortals in the face of divine power.</em></p><ul><li>Vitality (at once): every ability score under 15 rises to 15, every score from 15 to 18 rises by 1, and then the best score rises by 1 more. Example: Str 18, Int 13, Wis 16, Con 9, Dex 17, Cha 15 becomes Str 20, Int 15, Wis 17, Con 15, Dex 18, Cha 16.</li><li>Immortality: the wearer does not age while he wears it. Spells and attacks that age him take only 1 month for every year they would normally cause.</li><li>Invulnerability: immune to normal poison and disease, regains 1 hit point a round, and is harmed only by +1 or better magical weapons.</li><li>Authority: his presence is so strong he can give a command at will, as the 1st level cleric spell, but only against characters of lower level.</li><li>Magic resistance equal to twice his level, making him all but immune to spells of low-level magic-users.</li><li>After wearing it a month or more, he makes a Wisdom check each week to understand the mysteries of the Divine Shadow. Once he succeeds: unseen servants attend him, opening doors and fetching drinks without being told; and he can cast shadow magic at will, though each casting costs him 5 hit points (the cloak&#x27;s regeneration catches up in time, but in close combat any delay can be deadly); and he can teleport himself and anyone touching him to a palace in a pocket dimension that is his domain, opulent but fleeting, which fills mortal visitors with a strange loneliness.</li><li>One year after mastering the Divine Shadow he gains the power of creation: a mix of major creation and fabricate with no material component, making objects out of thin air at will.</li><li>At the GM&#x27;s discretion long contact can give truly divine powers, such as superhuman ability scores or innate spell use, even godhood after decades or centuries of continuous use.</li><li>The danger: the cosmos takes him at face value. In time he gathers worshippers, or the servants of a rival god come demanding satisfaction for some unintended insult. When this happens regularly, it is time to cast off the mantle and return to mortal life.</li></ul><p><strong>Appearance.</strong> A short starry cape with fringed edges and a high collar.</p><p class=\"item-ref\">Archmagic p.23</p>",
+"rolls": [
+{
+"label": "Weekly Wisdom check: the Divine Shadow",
+"kind": "other",
+"formula": "1d20",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"folder": "Artifacts"
+},
+{
+"name": "The Mount Fantastic",
+"type": "magic",
+"img": "icons/svg/eye.svg",
+"system": {
+"source": "Archmagic p.24",
+"xp": "",
+"gpValue": "",
+"category": "artifact",
+"usable": "",
+"description": "<p><em>A fiendish creature: the corpse of a huge, dragon-like beast overlaid and fused with a massive device of bronze gears and crude mechanisms, the oldest of long-dead beasts animated by forced magic and technology. Dried, leathery wings sprout from bleached bones held up by riveted steel rods; huge hissing bellows do the work of the muscles that moved wings and tail, and the rotting head swings at the end of a long neck of interlocking plates.</em></p><ul><li>Only the most skilled riders can ride it: an airborne riding proficiency check at takeoff and during any difficult maneuver.</li><li>Magic resistance 70% and &quot;technology resistance&quot; 45%. Against any non-magical attack it gives off an improbability field: 45% of the time the laws of physics used against it go strangely wrong (a sword bonds with its body instead of hurting it, a winch is pulled into the ground instead of lifting it, and so on).</li><li>Its wings carry it and its rider at up to 45&quot; and let it travel in the Ethereal and Astral planes.</li><li>It spits gobbets of rotting flesh from deep in its iron-laced ribcage; each one that hits drains 2 levels, like an undead&#x27;s touch.</li><li>Like the undead, it is immune to sleep, charm, hold, death and cold spells. Clerics can turn it as a lich; turned, it backs off to 100 yards from the cleric but may keep following him at that distance.</li><li>Repairs: cure light wounds, cure serious wounds and similar spells work fully on it. A successful proficiency check in blacksmithing, leatherworking, healing or herbalism restores 1d4 hit points; these add up.</li><li>At 0 hit points it stops working. To destroy it for good, do 160 more points of damage (its technology resistance does not apply) and fill its skull with molten gold (about 1,000 gp worth). Otherwise it can be fully repaired.</li><li>Waking a dormant mount: its master must be 15th level or higher with Wisdom 13 or more. He engraves the commands it should obey on plates of the purest silver (50 sp each, up to 4 commands a plate), places them in its skull with an item of personal meaning worth at least 10 gp that he has carried for over 5 years, and spills half his own hit points&#x27; worth of blood into its mouth. Drinking it brings the beast to life.</li></ul><p><strong>Statistics.</strong> AC -4, 80 hit points, THAC0 4, 3 attacks a round: claws or tail 2d6, bite 4d6. Apply its technology resistance to every attack. Move 45&quot; flying. Magic resistance 70%.</p><p><strong>Appearance.</strong> A rotting dragon carcass driven by bronze gears, bellows and steel rods.</p><p><em>The book prints the gold as &quot;10,00 gp&quot;; read here as 1,000 gp.</em></p><p class=\"item-ref\">Archmagic p.24</p>",
+"rolls": [
+{
+"label": "Claw or tail",
+"kind": "dmg",
+"formula": "2d6",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Bite",
+"kind": "dmg",
+"formula": "4d6",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Improbability field (45%)",
+"kind": "other",
+"formula": "1d100",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Repair by proficiency",
+"kind": "heal",
+"formula": "1d4",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"folder": "Artifacts"
+},
+{
+"name": "The Serpentine Galleon",
+"type": "magic",
+"img": "icons/svg/eye.svg",
+"system": {
+"source": "Archmagic p.25",
+"xp": "",
+"gpValue": "",
+"category": "artifact",
+"usable": "",
+"description": "<p><em>A dragon-headed ship of iron, brass, copper and a strange red wood that will not burn. It cannot float, but it sails through the air as fast as a dragon flies.</em></p><ul><li>Flies at 30&quot;. Massive claws can grasp: anchors, or weapons that rip decks and shred sails.</li><li>Crewed by automatons of bronze and wood who work the gears that drive the oars, wings and rudder. They have rudimentary intelligence and superhuman strength, a dangerous mix: each has 30 hit points and AC 4 but never attacks, whatever happens. Nobody with less than 18 Strength can turn the gears.</li><li>An inferno in its belly powers it. Bellows can force superheated gas out of the figurehead&#x27;s mouth: fire breath for 9d8, once every 3 rounds at no cost. Each use beyond that cuts its movement by 5&quot;; at 0&quot; the ship falls.</li><li>It can sail between worlds. Dimensional travel is hard and needs the active guidance of a magic-user of 12th level or higher who has learned a series of command words by casting legend lore on the ship.</li><li>It has existed in many forms on many worlds. Ancient enemies of the Galleon and of those who would sail her hunt in lesser ships of similar design and turn up now and then, eager for a fight; few will explain themselves or hold back without one.</li></ul><p><strong>Appearance.</strong> A broad-beamed dragonship with a ram-headed figurehead, sail-wings and a long wooden tail with a bronze barb.</p><p class=\"item-ref\">Archmagic p.25</p>",
+"rolls": [
+{
+"label": "Fire breath",
+"kind": "dmg",
+"formula": "9d8",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"folder": "Artifacts"
+},
+{
+"name": "The Singularity Engine",
+"type": "magic",
+"img": "icons/svg/eye.svg",
+"system": {
+"source": "Archmagic p.26",
+"xp": "",
+"gpValue": "",
+"category": "artifact",
+"usable": "",
+"description": "<p><em>One of the most powerful artifacts ever made, though all of its vast mechanism that appears on the prime material plane is a rather ordinary-looking key. The engine itself is several complex devices placed in four different dimensions. They draw two worlds together and use their essence to make a third world out of half of each; the rest of the essence is drawn into the engine and stored.</em></p><ul><li>A mortal who touches the key saves vs. death magic or is consumed by the engine, mind, body and soul utterly destroyed; only a full wish brings him back. With a successful save he is attuned to the key and immune to that effect from then on.</li><li>The key is cold and carries a mild current like static. No mortal power can bend or destroy it, and it has 85% magic resistance against spells such as locate object.</li><li>By an act of will the attuned holder can make any object he wants, whatever its size or complexity:</li><li>Small objects, at will: anything he could carry easily in one hand. A handful of coins is no problem.</li><li>Moderate objects, once a turn: no larger than the caster. He is stunned the next round and can do nothing but recover. Large weapons and armor are easy.</li><li>Large objects, once an hour: no bigger than a small hovel. He is stunned for a full turn and his current hit points are halved.</li><li>Huge objects: no upper limit, but he saves vs. spells; on a failure the attempt fails and he loses his attunement. Success stuns him for an hour, drops his current hit points to 0 and halves his Constitution; lost Constitution returns at 1 point per day of uninterrupted rest. There is a 16% chance that a huge creation has unexpected results, since some of the original world is woven into it.</li><li>It can make living things or magic items, but they may not be permanent. It cannot recreate something that exists or once existed, since it makes everything from scratch.</li><li>If primal entities exist in the campaign, each creation may draw a planar guardian&#x27;s attention: 1% for a small object, 2% moderate, 4% large, 8% huge.</li></ul><p><strong>Appearance.</strong> A plain, rather ordinary key.</p><p class=\"item-ref\">Archmagic p.26</p>",
+"rolls": [
+{
+"label": "Touching the key: save vs. death magic",
+"kind": "other",
+"formula": "1d20",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Huge object goes strange (16%)",
+"kind": "other",
+"formula": "1d100",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Planar guardian notices",
+"kind": "table",
+"formula": "",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "1d100",
+"rows": [
+{
+"lo": 1,
+"hi": 1,
+"text": "Small object: noticed on 01",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 2,
+"hi": 2,
+"text": "Moderate object: noticed on 01-02",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 3,
+"hi": 4,
+"text": "Large object: noticed on 01-04",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 5,
+"hi": 8,
+"text": "Huge object: noticed on 01-08",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 9,
+"hi": 100,
+"text": "Not noticed (whatever the size)",
+"formula": "",
+"kind": ""
+}
+]
+}
+}
+],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"folder": "Artifacts"
+},
+{
+"name": "Throne of Earthly Omnipotence",
+"type": "magic",
+"img": "icons/svg/eye.svg",
+"system": {
+"source": "Archmagic p.27",
+"xp": "",
+"gpValue": "",
+"category": "artifact",
+"usable": "",
+"description": "<p><em>The Earth Throne, whose origins are a mystery. It lies at the bottom of a vast cavern complex in the Earthspine mountains; the land around is said to be full of giants and patrolled by dwarves sworn to guard it. Legend says a long-forgotten god of the underworld held court on it and meddled freely in the mortal world.</em></p><ul><li>Anyone who sits on it saves vs. petrification at -5 to survive the surge of magic. Those who fail turn to stone; their stone faces join hundreds of others on the cavern walls. If anyone tries to harm the Throne, these faces grow out of the walls as stone golems and attack.</li><li>World Sympathy: while seated and concentrating, the attuned hears everything that happens in or on the world. Anyone unprepared for the flood of sensation saves vs. death magic or goes irreparably insane. A Wisdom check lets him focus on one conversation or one area. He also knows when events that affect the earth happen: earthquakes, avalanches, mining and so on.</li><li>While seated he needs no food or water, but for each full day the Throne nourishes him he saves vs. petrification. A failure works like flesh to stone, turning him to immobile stone within 6 days.</li><li>He knows the exact place and size of any mineral deposit.</li><li>Constructs of earth and stone at will: small ones (furnishings, cages, walls) up to 100 miles away, large ones (buildings, huge walls, shafts) up to 25 miles away.</li><li>Clay and stone golems anywhere within 50 miles, who do his bidding: one clay golem every turn, one stone golem every 10 minutes.</li><li>Earthquakes and avalanches over a 20 square mile area; mountains thrust up as far as 50 miles away; existing volcanoes within 100 miles erupt at his will.</li><li>Some powerful being usually &quot;owns&quot; it, keeping strong guards and wards around the Throne, the chamber and the mountain, and these beings often fight to take it from each other; the land around shows the scars. Mortals who use it for long are often corrupted and try to remake the world in their own image of perfection, to the suffering of everyone nearby.</li></ul><p><strong>Appearance.</strong> A seat of natural-looking stone, warm to the touch, in a cavern walled with stone faces.</p><p class=\"item-ref\">Archmagic p.27</p>",
+"rolls": [
+{
+"label": "Sitting on it: save vs. petrification at -5",
+"kind": "other",
+"formula": "1d20",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Each full day seated: save vs. petrification",
+"kind": "other",
+"formula": "1d20",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"folder": "Artifacts"
+},
+{
+"name": "The Codex",
+"type": "magic",
+"img": "icons/svg/book.svg",
+"system": {
+"source": "Archmagic p.32",
+"xp": "",
+"gpValue": "",
+"category": "scroll",
+"usable": "M",
+"description": "<p><em>Margus of Midwater, the Mad Magus, explored the edges of the mystic arts until his experiments led the king of Evenmoor to imprison him for destroying the king&#x27;s coastal keep and the lands around it. Forgotten in prison for many years, he found his cell covered with the scrawls of earlier prisoners, one of them a former court mage. As his own sanity slipped, he realized what the crude scrawls meant and, while waiting for release, copied the notes and formulas in his own blood onto the skins of rats he caught in his cell. By the time he finished, loneliness had made him truly mad, and anyone who reads the work may go mad too trying to follow his leaps of logic.</em></p><ul><li>No larger than a small loaf of bread: folded layers of ratskin cleaned of hair. It resists damage and reforms if torn or taken apart, but it can be unmade by reading it from back to front.</li></ul><table class=\"book-table\"><tr><th>Mastery</th><th>Study</th><th>Int</th><th>What it gives</th></tr><tr><td>Familiarity</td><td>2d6 days</td><td>14+</td><td>Nothing but a clear picture of how deep Margus&#x27; madness went. Spells now available (if of a level the student can cast): affect normal fires, audible glamer, dancing lights, mending, read magic, spook, blur, fool&#x27;s gold, forget, misdirection, web, delude, feign death, tongues, entomb, protective surroundings and smartfire.</td></tr><tr><td>Comprehension</td><td>2d4 more weeks</td><td>15+</td><td>The ravings start to fit together like a puzzle. Spells now available: confusion, contagion, hallucinatory terrain, minor creation, plant growth, polymorph self, shadow monsters, dream, feeblemind, shadow magic and rock-slide. The student can also detect invisibility with a successful Intelligence check.</td></tr><tr><td>Enlightenment</td><td>2d6 more months</td><td>18+</td><td>Margus&#x27; ravings no longer seem mad, but the student saves vs. spells or gains a mild insanity himself. Spells now available: limited wish, shadow walk, vanish, vision, binding, mind blank, sink and weird. The master permanently loses 1 point of Wisdom. A wish can restore it, but then he forgets everything he learned from the Codex.</td></tr></table><p>Study times add up. The GM rolls the time secretly; studying full time halves it, long absences double or triple it. If the student's Intelligence is too low when the time is up, the text makes no sense to him and more study is useless.</p><p><strong>New spells in the book</strong> (see the grimoire spells compendium): Entomb, Protective Surroundings, Smartfire.</p><p><strong>Appearance.</strong> A small bundle of folded, hairless ratskins written in blood.</p><p class=\"item-ref\">Archmagic p.32</p>",
+"rolls": [
+{
+"label": "Familiarity study (days)",
+"kind": "num",
+"formula": "2d6",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Comprehension study (weeks)",
+"kind": "num",
+"formula": "2d4",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Enlightenment study (months)",
+"kind": "num",
+"formula": "2d6",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"folder": "Grimoires"
+},
+{
+"name": "The Concordance Celestial",
+"type": "magic",
+"img": "icons/svg/book.svg",
+"system": {
+"source": "Archmagic p.34",
+"xp": "",
+"gpValue": "",
+"category": "scroll",
+"usable": "M",
+"description": "<p><em>Erol Menelome, a young mage, traveled for years through the religiously overzealous lands of Sanddusk, hoping to show the magic-fearing fanatics that the arcane arts could do as much good as harm. He was convicted of local crimes and banished to a prison camp where he was cruelly abused, and there he began to study the differences between arcane and clerical magic and wrote the Concordance. Over the years he came to believe both magics came from one unifying power beyond even the gods. As the line between the two blurred in his head, so did his sense of self and his sanity, and in old age he thought of himself as much a priest as a mage.</em></p><ul><li>Ten ordinary-looking volumes bound in brass and embossed velvet. To anyone but a cleric or magic-user it reads as an ordinary (if large) work on deities and their realms.</li><li>Anyone who is not a cleric or magic-user and reads more than a page saves vs. spells or drops to 0 level, and afterward may advance only as a cleric or magic-user.</li><li>The tomes are indestructible except by fire, and burning them burns the one who does it too: 2d6 a round while the tomes burn. Completely burned (10 rounds of hot burning), they reform in 1d8 days on the altar of the nearest church.</li><li>Divine notations: the last pages of each volume are blank, and the few pages before them read like messages to the gods. Each of the 10 tomes has a twin in the domain of one of 10 gods (the number can be changed to suit the campaign). Only a legend lore on a tome tells which god. Anything written on the blank pages appears in the god&#x27;s tome and is noticed, and perhaps acted on, within 1d100 hours.</li></ul><table class=\"book-table\"><tr><th>Mastery</th><th>Study</th><th>Int</th><th>What it gives</th></tr><tr><td>Familiarity</td><td>4d6 days</td><td>14+</td><td>Also needs Wisdom 14+. For several days the work seems flawed and nearly incomprehensible; near the end the first insights into magical and divine energy come. Spells now available: affect normal fires, charm person, detect undead, protection from evil, continual light, detect evil, glitterdust, know alignment, locate object, pyrotechnics, whispering wind, dispel magic, lightning bolt and protection from evil 10&#x27; radius. The student can affect clerical magic as if it were arcane: detect magic, dispel magic, extension, spell turning and permanency work on cleric spells as on magic-user spells.</td></tr><tr><td>Comprehension</td><td>3d6 more weeks</td><td>15+</td><td>One unifying force lies behind arcane and divine magic, beyond even the gods, at the very nature of existence. The student gains the religion proficiency, even as a mage. Spells now available: enchanted weapon, enervation, magic mirror, minor creation, plant growth, wizard eye, animate dead, chaos, dismissal, false vision, major creation, sending, anti-magic shell, control weather, death spell, enchant an item, geas, move earth, part water, reincarnation and Gregor&#x27;s dismissal. Having made the leap of faith, he turns undead and casts cleric spells as a cleric 10 levels below his magic-user level (a 15th level magic-user acts as a 5th level cleric).</td></tr><tr><td>Enlightenment</td><td>5d4 more months</td><td>18+</td><td>The student saves vs. rods, staves and wands at -4. If he fails, he loses all sense of his former class and all its abilities, and seeks to start over as a cleric; all clerical abilities gained from the book are lost too. Spells now available: banishment, control undead, finger of death, limited wish, sequester, vision, antipathy/sympathy, demand, trap the soul, gate, meteor swarm and wish. Once a day he may speak for 1 minute and be heard by a god of his choosing, though the gods seldom allow themselves to be disturbed often.</td></tr></table><p>Study times add up. The GM rolls the time secretly; studying full time halves it, long absences double or triple it. If the student's Intelligence is too low when the time is up, the text makes no sense to him and more study is useless.</p><p><strong>New spells in the book</strong> (see the grimoire spells compendium): Earth Sympathy, Gregor&#x27;s Dismissal, Interplanar Doorway.</p><p><strong>Appearance.</strong> Ten brass-bound volumes in embossed velvet.</p><p><em>The book&#x27;s enlightenment section says &quot;upon achieving comprehension&quot; before its spell list; read here as enlightenment. Earth sympathy and interplanar doorway appear in no mastery list: Erol mentions them as other spells of his own devising.</em></p><p class=\"item-ref\">Archmagic p.34</p>",
+"rolls": [
+{
+"label": "Familiarity study (days)",
+"kind": "num",
+"formula": "4d6",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Comprehension study (weeks)",
+"kind": "num",
+"formula": "3d6",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Enlightenment study (months)",
+"kind": "num",
+"formula": "5d4",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Burning the tomes (each round)",
+"kind": "dmg",
+"formula": "2d6",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "God notices writing (hours)",
+"kind": "num",
+"formula": "1d100",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"folder": "Grimoires"
+},
+{
+"name": "The Fallowmoor Scrolls",
+"type": "magic",
+"img": "icons/svg/book.svg",
+"system": {
+"source": "Archmagic p.36",
+"xp": "",
+"gpValue": "",
+"category": "scroll",
+"usable": "M",
+"description": "<p><em>Argen Fallowmoor was an arrogant young mage who learned from many wizards but called none master, thinking none worthy of his talent. As a wizard in his own right his search for knowledge took him beyond the veil of death: he found the remains of some of the greatest wizards who ever lived, forced them to reveal their long-lost secrets, and faithfully wrote down the interrogations.</em></p><ul><li>32 scrolls, each in a case of bone inlaid with silver filigree. Opening a case without the command word sets off a glyph that teleports the scrolls to a dark corner of a far-away library.</li><li>A spell makes the rest of each scroll invisible to anyone who has not read its first passage aloud.</li><li>Cases and scrolls are easily damaged or destroyed, but doing so brings down a curse that kills the culprit within a week.</li><li>The Whispering Host: phantoms of the dead whisper and taunt anyone reading the scrolls. At each level of mastery the student saves vs. spells, or the voices ruin his work and he must start the level over. On a roll of 1 or 5 he is also visited by one of the fallen masters, who has a lich&#x27;s statistics and seeks only the downfall of anyone who would master the scrolls.</li></ul><table class=\"book-table\"><tr><th>Mastery</th><th>Study</th><th>Int</th><th>What it gives</th></tr><tr><td>Familiarity</td><td>2d6 days</td><td>14+</td><td>Hints of Fallowmoor&#x27;s morbid fascination with death and the possible afterlives. Spells now available: cantrip, chill touch, detect undead, spectral hand, feign death, hold undead, vampiric touch and lesser shadowstrike. The student can speak with the dead once a day: the dead is not seen or felt, only heard, and need not cooperate, but must tell the truth.</td></tr><tr><td>Comprehension</td><td>2d6 more weeks</td><td>15+</td><td>A surprising intuition about death. +3 to spellcraft proficiency checks and to magical research. Spells now available: contagion, enervation, animate dead, magic jar, summon shadow, deep shadows and greater shadowstrike. The master can speak with the dead once an hour, and can cast one spell in the round after his own death. A spell that would cure more hit points than the blow that killed him brings him back to life, though it is more often used for revenge, a final attack or curse.</td></tr><tr><td>Enlightenment</td><td>3d4 more months</td><td>18+</td><td>The central mysteries of forgotten sorcery. Unless he saves vs. spells, a morbid fascination with death grips the master and he seeks to advance only in necromantic spells; on a roll of 1 his alignment also becomes chaotic evil (only a wish corrects it). Spells now available: death spell, reincarnation, control undead, finger of death, clone and energy drain. He can speak with the dead at will and draw on the depths of the spirit&#x27;s knowledge, whatever the spirit tries to hide. When he dies he can come back as a spirit whenever he likes and cast spells into the mortal world, but while on the mortal plane he can be turned as a spectre.</td></tr></table><p>Study times add up. The GM rolls the time secretly; studying full time halves it, long absences double or triple it. If the student's Intelligence is too low when the time is up, the text makes no sense to him and more study is useless.</p><p><strong>New spells in the book</strong> (see the grimoire spells compendium): Deep Shadows, Lesser Shadowstrike, Greater Shadowstrike.</p><p><strong>Appearance.</strong> Thirty-two scrolls in bone cases inlaid with silver filigree.</p><p class=\"item-ref\">Archmagic p.36</p>",
+"rolls": [
+{
+"label": "Familiarity study (days)",
+"kind": "num",
+"formula": "2d6",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Comprehension study (weeks)",
+"kind": "num",
+"formula": "2d6",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Enlightenment study (months)",
+"kind": "num",
+"formula": "3d4",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Whispering Host: save vs. spells (1 or 5 brings a fallen master)",
+"kind": "other",
+"formula": "1d20",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"folder": "Grimoires"
+},
+{
+"name": "The Lexicon Arcanus",
+"type": "magic",
+"img": "icons/svg/book.svg",
+"system": {
+"source": "Archmagic p.38",
+"xp": "",
+"gpValue": "",
+"category": "scroll",
+"usable": "M",
+"description": "<p><em>Orius of Estilon&#x27;s great curiosity led him to question every aspect of magic he could think of, and he found that if he searched long enough he could find the answers. He wrote them down and bound them in one massive tome, the Lexicon Arcanus.</em></p><ul><li>Hundreds of handmade, deckle-edged pages covered with tiny writing, bound in leather and gold and sealed with a golden symbol of the arcane.</li><li>Anyone but a magic-user of 10th level or higher who reads it permanently loses 1 hit point per page read. A reader who dies this way has his life absorbed into the tome, which seems to breathe when its pages turn.</li><li>The Simulacrum of Life: the book is like a living thing and can only be destroyed by &quot;killing&quot; it. It has AC 10 and 80 hit points (plus any it has absorbed). It looks unharmed while damaged and heals at the normal rate. Once killed it decays like flesh and is unreadable after 10 weeks; while it decays it can still be read, but grants no special abilities.</li></ul><table class=\"book-table\"><tr><th>Mastery</th><th>Study</th><th>Int</th><th>What it gives</th></tr><tr><td>Familiarity</td><td>4d4 days</td><td>14+</td><td>The student grasps aspects of magic he never knew existed, however high his level, and sees hints of deeper secrets. Spells now available: alarm, color spray, erase, feather fall, identify, mount, sleep, taunt, wall of fog, alter self, deeppockets, ESP, invisibility, irritation, levitate, strength, blink, fireball, haste, secret page and wind walk. He knows how to cast most economically and put the saved energy into the effect: he casts as a magic-user 1 level higher, and his spells act as if under an extension I spell.</td></tr><tr><td>Comprehension</td><td>3d6 more weeks</td><td>15+</td><td>He understands exactly how most spells work and why: any spellcraft attempt succeeds automatically. Unless he saves vs. petrification, he becomes obsessed with studying magic beyond the tome and seeks out magic items to take apart and study. Spells now available: charm monster, emotion, fire charm, illusionary wall, phantasmal killer, rainbow pattern, solid fog, advanced illusion, cloudkill, distance distortion, hold monster, magic jar, stone shape, anti-magic shell, disintegrate, glassee, legend lore, move earth, air identity, earth identity, fire identity and water identity.</td></tr><tr><td>Enlightenment</td><td>4d4 more months</td><td>18+</td><td>His mind fills with the whirling equations of magic. Intelligence and Wisdom each rise by 1 permanently, and if he fails a save vs. spells he seeks nothing but contemplation of the tapestry of magic. If he pushes his knowledge too far and uses it too often, primal entities take notice and may try to banish him, kill him or strip his power. Spells now available: banishment, control undead, duo-dimension, finger of death, mass invisibility, phase door, monster summoning V, power word stun, teleport without error, clone, mass charm, permanency, trap the soul, energy drain, gate, shape change and artifact enchantment. He can cast 2 spells at once, and 3 with an Intelligence check at -4; he must wait out their total casting time, but all other effects happen normally.</td></tr></table><p>Study times add up. The GM rolls the time secretly; studying full time halves it, long absences double or triple it. If the student's Intelligence is too low when the time is up, the text makes no sense to him and more study is useless.</p><p><strong>New spells in the book</strong> (see the grimoire spells compendium): Air Identity, Earth Identity, Fire Identity, Water Identity, Artifact Enchantment.</p><p><strong>Statistics.</strong> The tome: AC 10, 80 hit points plus any absorbed from readers; heals at the normal rate.</p><p><strong>Appearance.</strong> A massive leather-and-gold tome sealed with a golden arcane symbol.</p><p><em>The book prints the enlightenment spell list after &quot;upon achieving comprehension&quot;; read here as enlightenment. Water identity is listed but not described; it follows the other three.</em></p><p class=\"item-ref\">Archmagic p.38</p>",
+"rolls": [
+{
+"label": "Familiarity study (days)",
+"kind": "num",
+"formula": "4d4",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Comprehension study (weeks)",
+"kind": "num",
+"formula": "3d6",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Enlightenment study (months)",
+"kind": "num",
+"formula": "4d4",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"folder": "Grimoires"
+},
+{
+"name": "Bane Divine",
+"type": "magic",
+"img": "icons/svg/book.svg",
+"system": {
+"source": "Archmagic p.45",
+"xp": "",
+"gpValue": "",
+"category": "scroll",
+"usable": "M",
+"description": "<p><strong>13th level archmagic</strong> · Components V, S, M · Range 0 · Casting time Special · Duration Permanent · Save None · Area 1 weapon</p><p class=\"hint\">Read from the text, never memorized. Needs a magic-user of 26th level (casting table) to cast safely; below that, save vs. spells: failure means it simply fails, success means it backfires.</p><h3>Effect</h3><ul><li>Creates a weapon that can wound a god named when the spell is cast. How it works depends on how gods work in the campaign.</li><li>Where gods are very powerful characters who can only be killed on their home plane, it makes a +4 defender that does triple damage to the chosen deity and double damage to his minions.</li><li>Where gods are beyond mortal understanding, such weapons may be the only things that can even hurt a god, let alone kill one.</li><li>Only the GM knows the full truth about the gods. There may be no way to kill them at all, and the spell may be a lure for blasphemous fools who will be sent to eternal torment for their arrogance.</li><li>Cost, always the same: the caster permanently gives up 2 points of Constitution, 8 hit points and 1 point from his highest ability score.</li></ul><h3>Preparations</h3><ul><li>Every casting needs very different components, so the ritual needs an extensive laboratory stocked with everything from simple metals to rare compounds costing thousands of gold pieces.</li></ul><h3>Precautions</h3><ul><li>Hide the work from the intended victim: begin with a conjuring circle written with the names of the gods who oppose him, and close it with the immaculate ward.</li><li>Even so there is a 13% chance the victim&#x27;s minions sense the disturbance and come to investigate, so powerful defenders are wise.</li></ul><h3>Casting</h3><ul><li>First a divination of great power and fiendish complexity sets the weapon&#x27;s shape: 10 to 25 days. Those willing to deal with demons can easily find allies who will cut this time by half or more.</li><li>Then the weapon is crafted; from here the ritual is different every time, depending on the victim&#x27;s nature. It takes from a week to a year and must not be disturbed, or everything is lost and the caster cannot begin again for a year and a day.</li><li>When it is finished the caster names it aloud and states its purpose to confirm its destiny. Only the caster&#x27;s blood may mark the blade.</li></ul><h3>Backfire</h3><ul><li>If the spell is done wrong, the intended victim knows of the attempt and acts against the caster and anyone who tries to stop the vengeance of the gods. The intervention is usually brief but absolute.</li></ul><p class=\"item-ref\">Archmagic p.45</p>",
+"rolls": [
+{
+"label": "Minions notice (13%)",
+"kind": "other",
+"formula": "1d100",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Divination to shape the weapon (days)",
+"kind": "num",
+"formula": "1d16+9",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"folder": "Archmagics: 13th level"
+},
+{
+"name": "Blight",
+"type": "magic",
+"img": "icons/svg/book.svg",
+"system": {
+"source": "Archmagic p.46",
+"xp": "",
+"gpValue": "",
+"category": "scroll",
+"usable": "M",
+"description": "<p><strong>13th level archmagic</strong> · Components V, S, M · Range 0 · Casting time 5 nights · Duration Permanent · Save None · Area Sphere with a radius in miles equal to the caster&#x27;s level</p><p class=\"hint\">Read from the text, never memorized. Needs a magic-user of 26th level (casting table) to cast safely; below that, save vs. spells: failure means it simply fails, success means it backfires.</p><h3>Effect</h3><ul><li>A potent, permanent curse: the area slowly loses everything healthy and beautiful. At most a sphere whose radius in miles equals the caster&#x27;s level.</li><li>From the start no flower blooms, one of the surest signs. In the first month animals sense the coming sickness and start to leave.</li><li>By the third month only vermin remain; crops and small plants wither and die, disease grows more common, and an unpleasant smell settles over the land.</li><li>After six months it reaches sturdier things: trees and buildings. Wood rots, water stagnates, foundations crumble.</li><li>The only way to lift it is for a cleric of 15th level or higher to pronounce a holy word followed at once by forbiddance. That lasts only for a time unless the cleric has the chalice used to cast the spell.</li></ul><h3>Preparations</h3><ul><li>A chalice of virgin silver is made. The caster etches his name rune in the basin three times, then casts enchant an item on it followed at once by three curse spells (the reverse of bless).</li><li>Every night for a year he invokes his own spirit, speaks the Third Violation and spills his blood into the chalice until his vision blurs. Within an hour the silver drinks the blood, darkening; on the last night the vessel turns black as midnight.</li><li>This weakens him: he permanently loses 1 Strength and 1 Constitution.</li></ul><h3>Precautions</h3><ul><li>Calling on the wasting spirits is dangerous. After each night of the ritual the caster should be purified with cure disease from a cleric of 9th level or higher, or there is a 13% chance each night that he catches a deadly plague.</li></ul><h3>Casting</h3><ul><li>Find the exact center of the area; the ritual is done there, one hour a night for five nights.</li><li>Night 1: robes of grey and black; speak the first and second passages and recite the Invocation of Dread.</li><li>Night 2: black robes; speak the first and third passages and anoint the ground with blood.</li><li>Night 3: robes of black and red; speak the fourth, fifth and sixth passages.</li><li>Night 4: grey robes; speak the seventh and eighth passages and recite the Desolate Lament.</li><li>Night 5: red robes; speak the seventh passage and pour the rest of the blood into the earth.</li></ul><h3>Backfire</h3><ul><li>The spell&#x27;s power strikes the caster with a wasting disease. Every day he saves vs. death magic or loses 1 point each of Strength, Constitution and Charisma. At Constitution 0 he dies and rots away to nothing in a single night.</li><li>A full wish followed by regeneration halts it for a year and a day; there is no permanent cure.</li></ul><p><em>The level is printed in a blackletter face where 3 and 5 look alike; its digit matches a 3 rather than the 5 of &quot;5 nights&quot;, so it is read as 13th level. The precautions speak of &quot;each of the seven nights of the ritual&quot;, but the casting takes five nights.</em></p><p class=\"item-ref\">Archmagic p.46</p>",
+"rolls": [
+{
+"label": "Plague each night without cure disease (13%)",
+"kind": "other",
+"formula": "1d100",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Backfire: daily save vs. death magic",
+"kind": "other",
+"formula": "1d20",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"folder": "Archmagics: 13th level"
+},
+{
+"name": "Celestial Realignment",
+"type": "magic",
+"img": "icons/svg/book.svg",
+"system": {
+"source": "Archmagic p.47",
+"xp": "",
+"gpValue": "",
+"category": "scroll",
+"usable": "M",
+"description": "<p><strong>14th level archmagic</strong> · Components V, S, M · Range Special · Casting time 1 day · Duration Permanent · Save None · Area Special</p><p class=\"hint\">Read from the text, never memorized. Needs a magic-user of 28th level (casting table) to cast safely; below that, save vs. spells: failure means it simply fails, success means it backfires.</p><h3>Effect</h3><ul><li>Rearranges the stars: moons, stars and whole constellations, as the caster wishes.</li><li>Only the caster knows the new constellations and their paths. Every other stargazer must plot the remade heavens for a full year before trusting any future alignment.</li><li>Magic that depends on the alignment of heavenly bodies will at best not work when it should, and will likely never work again. Many powerful mages will not be pleased.</li><li>Where fortune telling by the stars works and the caster has the astrology proficiency, he can arrange good or bad omens for coming events; in some worlds these give real bonuses or penalties.</li><li>While casting he can set meteors to fall anywhere in his view during the 24 hours after it is done: as a meteor swarm with double the missiles.</li><li>The casting is so draining that the caster&#x27;s hit points drop to 0 at once, and his Wisdom and Constitution each drop by 1 permanently.</li></ul><h3>Preparations</h3><ul><li>For a full year the caster plots each star&#x27;s place in the sky and decides each one&#x27;s new place.</li><li>Then twenty-five cords of wood are gathered from at least ten dead oaks in a single moonless night, and the next day are laid out in piles across a flat meadow at least half a mile square, forming a map of the new stars. A fire opal worth at least 50 gp goes in the center of each pile, and each is sprinkled with the ashes of a burned priest&#x27;s robe.</li></ul><h3>Precautions</h3><ul><li>The day before, assistants make the exact layout of the piles, since the caster must fill his mind all day with images of the heavens he intends. If his vision is broken even for a moment, the spell fails.</li></ul><h3>Casting</h3><ul><li>The moment the sun has set, he begins a blindfolded dance among the piles, lighting each as he passes: the dimmest stars first, the brightest last. All must be lit before the first rays of dawn.</li><li>With all the fires burning, he removes the blindfold and stares at the sky as the stars take their new places.</li></ul><h3>Backfire</h3><ul><li>The caster is whisked into the sky and vanishes; the stars keep their old places. He can be assumed dead, or, if the GM wishes, the stars carried him off to be imprisoned or punished for his insult, which could lead to strange adventures in the heavens.</li></ul><p class=\"item-ref\">Archmagic p.47</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"folder": "Archmagics: 14th level"
+},
+{
+"name": "Dual Identity",
+"type": "magic",
+"img": "icons/svg/book.svg",
+"system": {
+"source": "Archmagic p.48",
+"xp": "",
+"gpValue": "",
+"category": "scroll",
+"usable": "M",
+"description": "<p><strong>10th level archmagic</strong> · Components V, S, M · Range 0 · Casting time 1 night · Duration Permanent · Save None · Area 1 person</p><p class=\"hint\">Read from the text, never memorized. Needs a magic-user of 20th level (casting table) to cast safely; below that, save vs. spells: failure means it simply fails, success means it backfires.</p><h3>Effect</h3><ul><li>The subject can pursue two destinies at once: he advances in 2 classes at the same time, always using the better tables and ignoring most multi-class limits. (The book warns GMs that this is a big cheat of the rules, to be used only with a good campaign reason.)</li><li>Any combination of classes, whatever his race.</li><li>Both classes advance together: every experience point awarded counts in full for both.</li><li>He always uses the better hit die of the two, and the better saving throw.</li><li>He may use any equipment (armor, weapons and so on) either class allows, and the spell smooths over any conflict between them: a fighter/magic-user can cast spells in armor.</li></ul><h3>Preparations</h3><ul><li>The subject must somehow have his Dexterity, Intelligence, Wisdom and Constitution each permanently raised by 1 point first.</li><li>An unused rod of absorption is obtained and sterilized by steaming it over mint leaves and juniper berries.</li></ul><h3>Precautions</h3><ul><li>The rod must be fully sterilized and the mint and berries free of fungus and parasites. Otherwise the spell fails and a duplicate of the subject grows out of his chest.</li></ul><h3>Casting</h3><ul><li>The subject lies naked on a slab of dew-covered granite and is put in a trance by a suggestion spell from a magic-user of 10th level or higher.</li><li>The sign of spiritual destiny is painted on his chest in the caster&#x27;s blood, leaving the wall of the fourth host unconnected. There the caster makes a cut and slides one end of the rod of absorption under the skin until the other end rests on the forehead. The blood is caught in a clean cloth before it can spill onto the stone.</li><li>The caster calls on the Lords of Destiny, presenting the subject&#x27;s ambitions and desires. If they do not find him wanting, his new life essence flies from the sky like lightning; it strikes him properly only if the rod is placed exactly right.</li><li>Afterward the rod is broken and the wound tended. The subject spends 6 weeks in contemplation of his future, stopping only to eat and sleep.</li></ul><h3>Backfire</h3><ul><li>If the spell goes wrong or the Lords reject the subject&#x27;s wishes, a bolt of primal energy strikes him and drains all his experience: he drops to 0 level and can never advance again, however he tries.</li><li>Only a wish cast by the subject&#x27;s deity restores his ability to advance; the lost levels never come back.</li></ul><p class=\"item-ref\">Archmagic p.48</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"folder": "Archmagics: 10th level"
+},
+{
+"name": "Doom Inexorable",
+"type": "magic",
+"img": "icons/svg/book.svg",
+"system": {
+"source": "Archmagic p.49",
+"xp": "",
+"gpValue": "",
+"category": "scroll",
+"usable": "M",
+"description": "<p><strong>14th level archmagic</strong> · Components V, S, M · Range 0 · Casting time 6 hours · Duration Permanent · Save Special · Area Special</p><p class=\"hint\">Read from the text, never memorized. Needs a magic-user of 28th level (casting table) to cast safely; below that, save vs. spells: failure means it simply fails, success means it backfires.</p><h3>Effect</h3><ul><li>Destroys all the caster&#x27;s opponents, whatever their number, type or power: as sure against an army as against an ancient dragon.</li><li>A black wave of consuming fire springs from his hands and grows into a massive wall that rolls out from him, passing over everyone allied or neutral toward him and consuming everyone opposed to him, leaving only a blackened, steaming skeleton.</li><li>It normally strikes all foes in one confrontation, from a single opponent to a whole battlefield. With a Wisdom check at -6, it goes on beyond the immediate area and consumes every being actively opposed to the caster.</li><li>Only gods and other truly immortal beings get a save vs. death magic; on a success they are not consumed at once but take 10d4 x 10 (100-400) burning damage.</li></ul><h3>Preparations</h3><ul><li>A torch is made from a branch of a hundred-year-old mahogany tree and the lining of a robe of stars (destroying the robe), then soaked for four hours in the blood of a king.</li><li>Once the blood stops dripping, its end is thrust into a portal to the negative material plane, lighting it with ebon fire.</li></ul><h3>Precautions</h3><ul><li>Handle the torch while lighting it only with gauntlets blessed by a cleric of at least 5th level, or be drained of 3 levels.</li><li>Do not leave its end in the plane more than 45 seconds: the plane&#x27;s inhabitants are drawn to it and try to drag it and its holder in.</li></ul><h3>Casting</h3><ul><li>Giving thanks to the Lords of Light and Darkness, use the torch to light a brazier of commanding fire elementals, and keep the brazier near during the casting however hot it gets.</li><li>Call up your most real hatred and nurse it until tears come, then sweep your hands into the brazier (they do not burn) and hurl your hatred, black as the fire, at your foes.</li><li>Though the ritual is done, keep your anger fixed on the Fates and unknown foes and rail at the sky until your nearest foes are consumed, and all your enemies will die.</li></ul><h3>Backfire</h3><ul><li>If it is done wrong, or the caster&#x27;s hatred weakens at all during the casting, the dark flames rise and consume him at once. If he also fails a save vs. spells, everyone allied with him in the immediate area is consumed as well.</li></ul><p class=\"item-ref\">Archmagic p.49</p>",
+"rolls": [
+{
+"label": "Immortal who saves: burning damage",
+"kind": "dmg",
+"formula": "10d4*10",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"folder": "Archmagics: 14th level"
+},
+{
+"name": "Enslave the Sky",
+"type": "magic",
+"img": "icons/svg/book.svg",
+"system": {
+"source": "Archmagic p.50",
+"xp": "",
+"gpValue": "",
+"category": "scroll",
+"usable": "M",
+"description": "<p><strong>13th level archmagic</strong> · Components V, S, M · Range 0 · Casting time 3 hours · Duration Permanent · Save None · Area Special</p><p class=\"hint\">Read from the text, never memorized. Needs a magic-user of 26th level (casting table) to cast safely; below that, save vs. spells: failure means it simply fails, success means it backfires.</p><h3>Effect</h3><ul><li>Gives a mortal limited mastery of the heavens:</li><li>Conjure bound storms at will with no material components, controlling up to 3 at a time whatever the range or line of sight.</li><li>Hear anything that happens under the open sky and send messages on the wind: like a crystal ball with clairaudience, with no picture, but working both ways.</li><li>Command the skies to lift him: he flies with the speed and agility of a dragon. The winds can also lift other objects, as telekinesis.</li><li>Control weather at will, and call lightning from any storm he makes. His control overrides other characters&#x27; spells and powers.</li></ul><h3>Preparations</h3><ul><li>A censer controlling air elementals that has been used at least 7 times over no less than 13 years. A new censer made for the spell makes the ritual backfire automatically.</li></ul><h3>Precautions</h3><ul><li>The casting causes massive weather disturbances for miles in all directions; the freak windstorms can do great damage and warn the locals, so cast it well away from civilized lands.</li></ul><h3>Casting</h3><ul><li>Cast it on a high place such as a mountaintop, but not within a hundred feet of earth, water or fire; a wooden tower with a high platform gets around this.</li><li>Strip completely and shave off all body hair. Standing naked in the wind, draw a hundred and one short, sharp breaths to cleanse the lungs, though it makes you dizzy.</li><li>Chant the seven verses. By the third your throat goes rough and the words go silent, but read on. By the fifth your throat bleeds and your voice returns, but read on. The seventh thunders out across the sky.</li><li>When the sky spirits rise, show them the censer and destroy it with three blows of your bare fist; the ritual empowers you. Seeing your might, they lament: silence them with the Interviction, and draw them into the vessel of your soul with the final passage. The sky is yours to command.</li></ul><h3>Backfire</h3><ul><li>The wind spirits turn on the caster in a vicious rage and kill him instantly. A character torn apart this way can be raised (resurrection), but all the parts must be found first and rejoined with a wish or regenerate.</li></ul><p><em>The level and casting time are printed in a blackletter face where 3 and 5 look alike; the level digit matches the 3 of &quot;3 hours&quot;, so it is read as 13th level.</em></p><p class=\"item-ref\">Archmagic p.50</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"folder": "Archmagics: 13th level"
+},
+{
+"name": "Entropy Unbound",
+"type": "magic",
+"img": "icons/svg/book.svg",
+"system": {
+"source": "Archmagic p.51",
+"xp": "",
+"gpValue": "",
+"category": "scroll",
+"usable": "M",
+"description": "<p><strong>13th level archmagic</strong> · Components V, S, M · Range Special · Casting time 1 hour · Duration 1 round/level · Save None · Area Special</p><p class=\"hint\">Read from the text, never memorized. Needs a magic-user of 26th level (casting table) to cast safely; below that, save vs. spells: failure means it simply fails, success means it backfires.</p><h3>Effect</h3><ul><li>Forges the raw essence of chaos into a mindless juggernaut, one of the most potent weapons a mortal wizard can wield: it can lay waste to mountains and swallow seas.</li><li>It never looks the same twice: usually an energy construct, sometimes something more physical such as whirling knives or the dreaded &quot;war wheel&quot;, and at least twice a ravening beast of immense size.</li><li>Its mere sight causes fear in characters of 3rd level or lower. Its presence upsets the weather, causing violent electrical storms that last for days after it leaves.</li><li>The caster keeps it for as many rounds as his level, commanding it to destroy anything in his line of sight. Each attack takes three rounds: it travels to the target on the first, destroys it on the second, and returns on the third.</li><li>Nothing withstands it: one attack can bring down a mountain, a castle or almost anything the caster can imagine. But it is too big to aim at a single individual.</li></ul><h3>Preparations</h3><ul><li>A tiny, perfect glass sphere: no air bubbles, discoloration or flaws of any kind, or it is useless.</li><li>Every day for three phases of the moon the caster casts enchant an item and major creation on it, reciting the greater invocation of substance. When it is ready he casts permanency on it to seal the wards.</li></ul><h3>Precautions</h3><ul><li>Raw chaos is extremely dangerous, especially near other magic. Make sure no magic items are within a hundred yards. When the spell is cast, every magic item within a hundred yards has a 1 in 6 chance of exploding for 6d6 damage to everyone within a 15&quot; radius.</li></ul><h3>Casting</h3><ul><li>Scribe the Arach Configuration in bone dust and silver powder, working slowly and repeating the invocation of outer essence to keep focus.</li><li>With its warding rings in place, light one candle for every year you have lived and wait until the flames burn green to finish the final rune.</li><li>Set the orb before you, reach beyond and grasp the heart of decay with an iron fist of will, dripping its fiery blood into the glass. When the sphere is full to bursting, smash it on a silver coin and release the juggernaut.</li></ul><h3>Backfire</h3><ul><li>The gathered power discharges and destroys the caster in some strange and usually spectacular way; with chaos, any death that suits the GM&#x27;s fancy works. It is always fatal and only ever strikes the caster. Only a wish followed by resurrection restores him.</li></ul><p class=\"item-ref\">Archmagic p.51</p>",
+"rolls": [
+{
+"label": "Each magic item within 100 yards explodes on a 1",
+"kind": "other",
+"formula": "1d6",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Exploding item",
+"kind": "dmg",
+"formula": "6d6",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"folder": "Archmagics: 13th level"
+},
+{
+"name": "Exclusive Essence",
+"type": "magic",
+"img": "icons/svg/book.svg",
+"system": {
+"source": "Archmagic p.52",
+"xp": "",
+"gpValue": "",
+"category": "scroll",
+"usable": "M",
+"description": "<p><strong>13th level archmagic</strong> · Components V, S, M · Range 0 · Casting time 1 night · Duration Permanent · Save None · Area Up to 1 square mile per level</p><p class=\"hint\">Read from the text, never memorized. Needs a magic-user of 26th level (casting table) to cast safely; below that, save vs. spells: failure means it simply fails, success means it backfires.</p><h3>Effect</h3><ul><li>The caster takes control of the ambient magic of the area: he chooses who may cast spells and who may not, or even which spells may be cast. He decides when he casts it, and it cannot be changed unless the spell is cast again.</li><li>Exceptions can lift the limits for chosen people, chosen spells or set circumstances, but they must be clearly defined at casting. Example: a ward where only masters of one magical order can cast direct-damage spells. Passwords and level limits are possible too.</li><li>Magic-users of less than half the caster&#x27;s level cannot cast magic of any kind. Those of half his level or more must save vs. spells every time they try to cast; a failure means the spell fails and is lost from memory.</li><li>Casters of higher level than the caster may freely cast spells of a level up to the difference between their levels: against a 16th level caster, a 20th level magic-user casts spells of 4th level or lower freely. Higher spells need the save.</li></ul><h3>Preparations</h3><ul><li>Ten uncut gemstones worth at least 500 gp in all for every square mile the ward will cover. A jeweler must cut them into the symbolic shapes the ritual calls for, which can be very costly and slow, since the cuts are delicate.</li><li>A wand of negation.</li></ul><h3>Precautions</h3><ul><li>When the ward is first set there is a backlash that can shatter enchantments: keep magic items not part of the spell out of the area. Any permanent enchantment exposed to a new ward has a 1 in 8 chance of giving way.</li></ul><h3>Casting</h3><ul><li>Wake the spirit in each gemstone. For a large area this is laborious; assistants of at least 6th level can speed it.</li><li>Surround yourself with three interlocking wards, working the stones into the pattern as incidental nodes while reciting the rhythmic inspiration to tune them to your focus.</li><li>Empty your mind of all memorized spells, pouring them silently into the earth, then purify yourself with words, will and water.</li><li>Finish each canto in turn; before each passage anoint each gemstone with the indirect light of a hooded lantern or a corpse candle.</li><li>When all the passages are spoken, cry out the final invocation and snap the wand of negation in half. As the ward begins to form, state your demands before the light fades from the last gem.</li></ul><h3>Backfire</h3><ul><li>The ward fails to form and the energy feeds back into the caster, binding him so that he can never cast even the simplest spell again. Not even a full wish reverses it.</li></ul><p><em>The level is printed in a blackletter face where 3 and 5 look alike; its digit matches a 3, so it is read as 13th level.</em></p><p class=\"item-ref\">Archmagic p.52</p>",
+"rolls": [
+{
+"label": "Each permanent enchantment gives way on a 1",
+"kind": "other",
+"formula": "1d8",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"folder": "Archmagics: 13th level"
+},
+{
+"name": "Genesis",
+"type": "magic",
+"img": "icons/svg/book.svg",
+"system": {
+"source": "Archmagic p.53",
+"xp": "",
+"gpValue": "",
+"category": "scroll",
+"usable": "M",
+"description": "<p><strong>14th level archmagic</strong> · Components V, S, M · Range 0 · Casting time 1 day and 1 minute · Duration Permanent · Save None · Area Special</p><p class=\"hint\">Read from the text, never memorized. Needs a magic-user of 28th level (casting table) to cast safely; below that, save vs. spells: failure means it simply fails, success means it backfires.</p><h3>Effect</h3><ul><li>Calls into being an entire new world, complete in every way: mountains, seas, plants and animals. Only intelligent life is missing (it would arise after many centuries).</li><li>The new world (really a whole universe) is a prime plane of its own beside the caster&#x27;s home plane, and could cut his home plane off from the planes around it.</li><li>It is normally made at random, but with an Intelligence check at -8 the caster can shape it in rough ways (how much water, how rich the mountains are in minerals, where great caverns lie and so on).</li><li>Afterward he has links to his world: he senses when it is threatened, though not by what; no creature of the world ever harms him (natural accidents still can); and from any other dimension he can return there at will, as teleport without error.</li></ul><h3>Preparations</h3><ul><li>The essences of Earth, Air, Fire and Water, and of Life, Death and Magic, kept safe in vessels of purest crystal until the casting. Even a corrupt gaze spoils them.</li><li>The approval of his god or gods, whose energy powers the spell.</li></ul><h3>Precautions</h3><ul><li>Cast it into the ether as described. Cast into an existing material plane, the overlapping elemental matrixes devastate everything for hundreds of miles: whole regions are inextricably changed as everything, living or not, is warped or destroyed (the caster included).</li></ul><h3>Casting</h3><ul><li>First cast interplanar doorway or a similar spell to open a portal to the Ethereal plane, held open throughout. Strong allies are wise, since creatures of the ether may notice the portal and attack. They may go into the ether to defend him, but must not be there just before the spell takes effect.</li><li>The caster beseeches the realm of Creation and summons the energy of his patron, acting for a day as a conduit for divine power. He ages ten times ten months (100 months) and loses 2 Strength and 2 Constitution for good.</li><li>One minute before the end he opens the essence vessels, letting the divine energy spray them into the ether, where they come together as the new world. When it is done he and anyone near him are carried to the new world.</li></ul><h3>Backfire</h3><ul><li>Everything for 100 miles around the caster is laid waste in a single massive blast, and the divine power turns him into an immortal undead-like creature, driven hopelessly mad.</li></ul><p class=\"item-ref\">Archmagic p.53</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"folder": "Archmagics: 14th level"
+},
+{
+"name": "Glory Everlasting",
+"type": "magic",
+"img": "icons/svg/book.svg",
+"system": {
+"source": "Archmagic p.54",
+"xp": "",
+"gpValue": "",
+"category": "scroll",
+"usable": "M",
+"description": "<p><strong>11th level archmagic</strong> · Components V, S, M · Range 0 · Casting time 1 day · Duration Permanent · Save None · Area 1 person</p><p class=\"hint\">Read from the text, never memorized. Needs a magic-user of 22th level (casting table) to cast safely; below that, save vs. spells: failure means it simply fails, success means it backfires.</p><h3>Effect</h3><ul><li>Moves a character&#x27;s personality permanently into a magic weapon, where neither his soul nor his mind will ever die. He is fully aware of everything around the weapon as if he had normal senses, and keeps his living Intelligence and Wisdom. He can guide or even control whoever uses it.</li><li>+1 weapon: if the wielder makes a Wisdom check, the personality can speak to him telepathically.</li><li>+2 or +3 weapon: it speaks with the wielder whenever it wishes. If the wielder fails a save vs. paralyzation, it controls his movements while the weapon is held, for as many minutes as he missed the save by.</li><li>+4 or better: it speaks whenever it wishes. If the wielder fails a save vs. paralyzation, it controls him completely, held or not; he does not remember that time and usually thinks he was asleep or unconscious. With an Intelligence check it can make the weapon fly on its own for as many minutes as it made the check by, with Strength equal to the personality&#x27;s Intelligence.</li><li>An artifact: all the +4 powers, and a former spellcaster can cast the spells he had memorized when he went into the weapon. They are permanent and never need memorizing again.</li></ul><h3>Preparations</h3><ul><li>A gemstone worth at least 10,000 gp and a vial of oil of timelessness. Decide which magic weapon will receive the personality.</li></ul><h3>Precautions</h3><ul><li>Choose the weapon carefully: many magic weapons are unsuitable in some way. If it has an alignment different from the subject&#x27;s, the personality&#x27;s alignment changes when they fuse.</li></ul><h3>Casting</h3><ul><li>Cast a modified magic jar on the subject, using the gemstone in place of the usual receptacle.</li><li>Wrap the soul-filled gem in a hank of virgin wool, soak the wool in the oil of timelessness and oil the whole weapon with it, reciting the mantra of everlasting fortitude.</li><li>Cast dominate (domination) on the now spiritless body and have it pick up the weapon and strike the gem. If the subject makes a system shock roll, the personality passes into the weapon and the empty body drops dead.</li></ul><h3>Backfire</h3><ul><li>The personality is trapped partway, usually in the gemstone. It is aware of its surroundings but cannot affect them at all. The only way to free the soul is to destroy the receptacle, which kills the personality.</li></ul><p class=\"item-ref\">Archmagic p.54</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"folder": "Archmagics: 11th level"
+},
+{
+"name": "Greater Apocalypse",
+"type": "magic",
+"img": "icons/svg/book.svg",
+"system": {
+"source": "Archmagic p.55",
+"xp": "",
+"gpValue": "",
+"category": "scroll",
+"usable": "M",
+"description": "<p><strong>15th level archmagic</strong> · Components V, S, M · Range 0 · Casting time 1 month · Duration Permanent · Save None · Area 1 world</p><p class=\"hint\">Read from the text, never memorized. Needs a magic-user of 30th level (casting table) to cast safely; below that, save vs. spells: failure means it simply fails, success means it backfires.</p><h3>Effect</h3><ul><li>The ultimate destructive power a mortal can hold: it destroys the world. There was once only one such spell, but dozens of variations have been written since.</li><li>Meant for the darkest villains, or for heroes in the most dire, universe-threatening situations.</li><li>A wave of annihilating force sweeps over the whole surface of the world in 1 turn and spares nothing. The entire world is consumed; only immortal artifacts or gods visiting the mortal plane are left, floating in the void where the world was.</li></ul><h3>Preparations</h3><ul><li>The caster had best hide far from civilization behind guards, traps and wards: for reasons unknown, every character of 5th level or higher within 250 miles comes to learn of the planned casting, seldom by sudden insight and more often by a twist of fate (they hear rumors of the spell or stumble onto the plan).</li><li>He must strengthen himself to survive a month of casting without a break for food or rest, and his Constitution must be raised to 19 or more.</li></ul><h3>Precautions</h3><ul><li>Few precautions besides those above are possible. He must be utterly sure of his intent: if his resolve wavers even slightly once the casting begins, he is taken to a plane of eternal torment where he suffers the dying moments of every being who has ever lived or ever will, until the end of time.</li><li>Those around him go about their business unaware of their doom. Those warned in time who have given up hope of stopping it might consider large amounts of strong drink.</li></ul><h3>Casting</h3><ul><li>As he begins he must somehow do three things, none of them possible by known magic (though perhaps by long spell research): ward himself against direct intervention by the gods; speak aloud the reasons of every being who ever wished the world to end; and bind himself, body and soul, to the world.</li><li>This is when would-be saviors usually turn up. He is at his most vulnerable and cannot be distracted by anything, relying entirely on his defenses.</li></ul><h3>Backfire</h3><ul><li>Certain damnation (see the precautions).</li></ul><p class=\"item-ref\">Archmagic p.55</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"folder": "Archmagics: 15th level"
+},
+{
+"name": "Knell of Darkness",
+"type": "magic",
+"img": "icons/svg/book.svg",
+"system": {
+"source": "Archmagic p.56",
+"xp": "",
+"gpValue": "",
+"category": "scroll",
+"usable": "M",
+"description": "<p><strong>13th level archmagic</strong> · Components V, S, M · Range Special · Casting time 5 days · Duration Permanent · Save None · Area Special</p><p class=\"hint\">Read from the text, never memorized. Needs a magic-user of 26th level (casting table) to cast safely; below that, save vs. spells: failure means it simply fails, success means it backfires.</p><h3>Effect</h3><ul><li>Closes off all contact between the prime plane and the void, the negative material plane. Every undead anywhere in the world is destroyed, along with every other creature whose existence is tied to the negative plane.</li><li>Some believe evil itself would be cut off from the world, being bound to the negative plane. Whether that is true is for the GM; it would certainly end the campaign (what adventure is there in a world without evil?). That larger effect may be only legend, but the spell surely destroys all undead.</li></ul><h3>Preparations</h3><ul><li>Seek out and defeat 6 liches and find the phylacteries holding their life essences. Hang them in the inner sanctum of a church, surrounded on all sides by holy icons, until the preparations are done.</li><li>Trace the lineage of 10 generations of vampires and write on a sheepskin what each said with its dying breath. Carry it at all times, memorizing and reciting it. After four days of this, dreams reveal the hidden subtext of the words; write it down and memorize it too. If no subtext appears, the lineage was wrong and he must start again.</li><li>Find a necromancer of 16th level or higher and cut off his head. Clean the flesh from it and leave the skull to bleach in the sun until the drying brain can be heard rattling inside.</li></ul><h3>Precautions</h3><ul><li>The liches&#x27; undead servants will surely try to recover the phylacteries. Sealed in the church they are fairly safe, but cunning undead find ways, by coercion or by destroying the church. A lich who gets his phylactery back stops at nothing for revenge.</li><li>As the components are gathered, ghosts, liches and other powerful undead grow uneasy. Once all the phylacteries are collected and the vampiric subtext memorized, they know what is happening and can find the caster by scrying, so the spell must go ahead as fast as possible.</li></ul><h3>Casting</h3><ul><li>Saw the top off the necromancer&#x27;s skull and throw away the dried brain. Break each phylactery in turn and pour its life essence into the skull, chanting the final vampiric subtext between essences.</li><li>Reseal the skull with holy oils and sealing wax and close it with the ward of Final Binding. Then chant the prayer of cleansing or save vs. death magic: a failure turns the caster&#x27;s alignment chaotic evil for good and stops the spell.</li><li>If he goes on, he lowers a black cloth over the skull&#x27;s eyes. A black shadow falls over the sun and the dark life-essence of every unliving creature is drawn into the skull.</li></ul><h3>Backfire</h3><ul><li>If anything is not done exactly, the spell fails and a portal between the planes opens for 13 days. Every corpse not properly laid to rest soaks up the negative energy and rises in 2d4 days as an undead creature.</li></ul><p><em>The level is printed in a blackletter face where 3 and 5 look alike; read here as 13th level, as for the other spells printed this way.</em></p><p class=\"item-ref\">Archmagic p.56</p>",
+"rolls": [
+{
+"label": "Prayer of cleansing: save vs. death magic",
+"kind": "other",
+"formula": "1d20",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Backfire: days until corpses rise",
+"kind": "num",
+"formula": "2d4",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"folder": "Archmagics: 13th level"
+},
+{
+"name": "Manifest Destiny",
+"type": "magic",
+"img": "icons/svg/book.svg",
+"system": {
+"source": "Archmagic p.57",
+"xp": "",
+"gpValue": "",
+"category": "scroll",
+"usable": "M",
+"description": "<p><strong>13th level archmagic</strong> · Components V, S, M · Range 0 · Casting time 1 night · Duration Permanent · Save None · Area Special</p><p class=\"hint\">Read from the text, never memorized. Needs a magic-user of 26th level (casting table) to cast safely; below that, save vs. spells: failure means it simply fails, success means it backfires.</p><h3>Effect</h3><ul><li>Grants a character his destiny at once, skipping all the effort it would take. Cast correctly, a character who would one day have become king becomes king immediately. The risk: if he was not destined to be king, he is killed.</li><li>If the subject&#x27;s destiny is one the GM knows, the result can simply be ruled. If the GM does not know whether he would succeed, the subject makes a Wisdom check, with a modifier for the scope of his ambition: a modest destiny such as knighthood for a capable fighter is fairly easy (+2 or +3); outrageous requests such as world domination or godhood should be nearly impossible (-10 or worse).</li><li>A subject killed by the spell slips, an unworthy corpse, into another timeline. Only a full wish or powerful dimension-travel magic recovers the body, which must then be resurrected.</li></ul><h3>Preparations</h3><ul><li>The caster must not sleep for three days before the casting, so his dreams do not mingle with the subject&#x27;s. A potion of vitality is recommended to stay alert.</li></ul><h3>Precautions</h3><ul><li>Destiny is one of the most powerful primal forces; leave it alone unless there is no other way. The spell can ripple across the whole campaign, and no precaution resists its power: a character who dares cast it is at the GM&#x27;s mercy.</li></ul><h3>Casting</h3><ul><li>Dress the subject in robes of virgin white stained with the runes of his life&#x27;s path, bound with a red sash embroidered with the runepath of the life you mean to call up. Do not speak until the sash is tied.</li><li>Surround him with silver-backed mirrors, each etched with the likeness of his ambitions. The image in his heart must match the mirrors or they shatter and the spell surely fails.</li><li>Speak the invocations of the lesser cycle and shield your eyes with your palms. After the last word there must be silence until the subject falls asleep; spells cannot enforce the silence or hurry his sleep.</li><li>As he sleeps he dreams, and each dream shows in the mirrors. When he dreams of his ambitions, recite the rest of the spell in a whispered monotone, lest you disturb him and conjure dangerous nightmares.</li><li>If all is done right, the mirrors dissolve into a shimmering mist that bathes him in the light of judgment. Do not look into it or your soul will be blinded. The light may crown him in glory, or destroy him.</li></ul><h3>Backfire</h3><ul><li>The subject&#x27;s destiny is changed: he is now destined for something he never intended and knows nothing about. Only the actions of others will give him clues to his new identity.</li></ul><p class=\"item-ref\">Archmagic p.57</p>",
+"rolls": [
+{
+"label": "Subject's Wisdom check (with ambition modifier)",
+"kind": "other",
+"formula": "1d20",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"folder": "Archmagics: 13th level"
+},
+{
+"name": "Minions",
+"type": "magic",
+"img": "icons/svg/book.svg",
+"system": {
+"source": "Archmagic p.58",
+"xp": "",
+"gpValue": "",
+"category": "scroll",
+"usable": "M",
+"description": "<p><strong>11th level archmagic</strong> · Components V, S, M · Range 0 · Casting time 1 week · Duration Permanent · Save None · Area Special</p><p class=\"hint\">Read from the text, never memorized. Needs a magic-user of 22th level (casting table) to cast safely; below that, save vs. spells: failure means it simply fails, success means it backfires.</p><h3>Effect</h3><ul><li>Creates a race of servitors who serve their creator with mindless loyalty. The loyalty is inherited and passes to future generations.</li><li>The minions are hideous humanoids whose look follows the cruel whims of their creator: limited intelligence and a dog&#x27;s lifespan. They have 2+2 hit dice, AC 8 and one unarmed attack a round for 1d6; other details depend on their description.</li><li>Power to heal: once a day he may lay on hands on each minion, curing 1d6 at a touch. Once an hour he may cure poison or cure disease on one minion. Once a day he may heal or regenerate, and once a week raise dead at the cost of 1 hit point of his own, permanently.</li><li>Power of authority: his word is law. He may give a command at will to any minion within earshot, and once a round cast charm person or suggestion on any minion in sight.</li><li>Power to destroy: reciting key passages backward unweaves a minion&#x27;s essence. One phrase takes two segments and does 6d6 to every minion within an 18&quot; radius. A whole passage takes a full round and kills any minion in sight that fails a save vs. death magic.</li></ul><h3>Preparations</h3><ul><li>At least forty humanoid captives, at least half of them female, all 0 level with Intelligence and Wisdom under 13, or they can resist the spell. Since these are hard to test, most wizards gather more just to be sure; one hundred and one is monstrous but traditional.</li><li>They are kept in the dark for a year and a day, eating only red meat. If the name of any of the gods of nature is spoken aloud near them the ritual fails, so they are kept gagged (particularly cruel enchanters remove their tongues).</li></ul><h3>Precautions</h3><ul><li>The first generation is none too bright and easily confused until they get used to their new forms. So that they do not take the wrong person for their master, attendants and assistants should wear masks or hoods. Some wizards seal the first generation in their cells and use them only to breed the more reliable generations that follow.</li></ul><h3>Casting</h3><ul><li>After reciting the names of six impostors of gods, the caster cuts the sigil of transformation into the flesh of each captive.</li><li>A limited wish is cast, and each captive&#x27;s heart is removed and burned in a mass cremation.</li></ul><h3>Backfire</h3><ul><li>The prisoners are transformed but hate their master, a hatred that may not surface until the second or third generation. When rage finally overwhelms reason, destroying the caster becomes the purpose of the whole race.</li><li>Nothing blunts this crusade, but charm spells override the inherited urge for as long as they last.</li></ul><p><strong>Statistics.</strong> Minion: AC 8, 2+2 hit dice, 1 unarmed attack for 1d6, limited intelligence.</p><p class=\"item-ref\">Archmagic p.58</p>",
+"rolls": [
+{
+"label": "Lay on hands",
+"kind": "heal",
+"formula": "1d6",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Unweaving phrase (18\" radius)",
+"kind": "dmg",
+"formula": "6d6",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Minion's fist",
+"kind": "dmg",
+"formula": "1d6",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"folder": "Archmagics: 11th level"
+},
+{
+"name": "Open Gate",
+"type": "magic",
+"img": "icons/svg/book.svg",
+"system": {
+"source": "Archmagic p.59",
+"xp": "",
+"gpValue": "",
+"category": "scroll",
+"usable": "M",
+"description": "<p><strong>13th level archmagic</strong> · Components V, S, M · Range 0 · Casting time 1 night · Duration Permanent · Save None · Area Special</p><p class=\"hint\">Read from the text, never memorized. Needs a magic-user of 26th level (casting table) to cast safely; below that, save vs. spells: failure means it simply fails, success means it backfires.</p><h3>Effect</h3><ul><li>An unholy ritual that opens a gateway to a dimension of demons, devils and the souls they torment. Its only use is to free the evil creatures imprisoned there, so it is useless to anyone but the most corrupt wizards, usually as part of a bargain with a lord of hell. Dominion and immortality are the traditional rewards.</li></ul><h3>Preparations</h3><ul><li>Dead earth where no prayer has been spoken since the dawn of man. Such places are very rare; only contact other plane or legend lore can confirm one.</li><li>The sacrifice of thirteen innocents. Their spiritual purity is harder to judge than their physical state; a dream spell helps.</li><li>Five swords made by blind smiths who sold their souls for their skill, quenched in blood and enchanted by the caster at a great cost in Constitution (five permanency spells).</li></ul><h3>Precautions</h3><ul><li>When the hordes of the abyss march into the world, the caster gets no special treatment. If he cast it as part of a bargain with a lord of the underworld, he would be wise to ask for some token that guarantees his safety.</li></ul><h3>Casting</h3><ul><li>Clear a conjuring circle and cover the ground with ash. Set out the tools of the art and recite the lesser cleansing over each. The caster dresses in red, the assistants in black and the sacrifices in purest white.</li><li>Light the braziers and call on the infernal sponsor; it shows itself with signs of blood and pain. When contact is sure, read the first canto.</li><li>Darkness gathers, making it hard to see and breathe. Do not falter, or blind spectres pry open the inner eye and torment the caster with illusions.</li><li>The assistants bring the sacrifices forward one at a time; the caster offers each a final temptation and curses those who falter before the killing. If their tears mark his robes he must change them, or fall to the venom of sympathy. Afterward the bodies are removed and the lingering spirits dismissed.</li><li>He takes up each sword, wakes the fire within it and plunges it into the earth. With the five standing before him he finishes the recitation over the wound they mark. If his heart is black and his will as strong as his desire, the pit opens.</li></ul><h3>Backfire</h3><ul><li>The ritual rattles the gates but does not open them, and always draws the attention of a demon lord whose frustration is satisfied only by the violent death of the fool who disturbed his slumber. There is no surviving it. If the caster also fails a save vs. spells, his soul is devoured and he can never be raised or resurrected.</li></ul><p class=\"item-ref\">Archmagic p.59</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"folder": "Archmagics: 13th level"
+},
+{
+"name": "Persistent Rebirth",
+"type": "magic",
+"img": "icons/svg/book.svg",
+"system": {
+"source": "Archmagic p.60",
+"xp": "",
+"gpValue": "",
+"category": "scroll",
+"usable": "M",
+"description": "<p><strong>13th level archmagic</strong> · Components V, S, M · Range 0 · Casting time 1 hour · Duration Permanent · Save None · Area 1 character</p><p class=\"hint\">Read from the text, never memorized. Needs a magic-user of 26th level (casting table) to cast safely; below that, save vs. spells: failure means it simply fails, success means it backfires.</p><h3>Effect</h3><ul><li>Binds the subject&#x27;s spirit to the prime plane for good, a strange kind of immortality. When he is killed his soul cannot go on to the afterworlds, so he is reincarnated as a child of the same race and sex.</li><li>From birth he is a normal child, but near adolescence his spirit reasserts itself and the old personality returns. He regains all his memory and abilities on his 16th birthday.</li><li>The only ways to prevent rebirth are to destroy or capture the soul with spells such as finger of death or trap the soul.</li></ul><h3>Preparations</h3><ul><li>A ruby mask made of one piece, so the ruby must be enormous: such stones are found only in the hearts of certain mountains or on other planes. An expert craftsman shapes it to look like the subject. Once ready it must be kept out of direct sunlight until the casting.</li></ul><h3>Precautions</h3><ul><li>A reborn character often has an identical twin, the child who should have been born. The twin lacks the bond most twins share and feels little kinship; sensing that something is wrong breeds ill will that can grow into deep resentment or hatred.</li><li>The reborn should deal with the twin as soon as he remembers the danger, or the twin may deal with him first; sometimes murder is the only answer. So those searching for a reborn character ask after surviving twins of pairs who recently suffered a &quot;tragic loss&quot;.</li></ul><h3>Casting</h3><ul><li>Dress the subject in red robes bound with three black cords. Begin one hour before dawn; the timing is critical, so consult a reliable astronomer.</li><li>Call on the silent voice and summon the future spirits to hear your demands. Soothe them with the rhythmic mantra, or your arrogance angers them.</li><li>Raise the ruby mask and recite the first four passages. When its eyes begin to glow, place it over the subject&#x27;s face, covering his features completely.</li><li>Finish the spell, watching for the shadows of forbiddance: if any grey spirits begin to appear, banish them with Gregor&#x27;s dismissal. At the final passage the mask vanishes and the subject is bound.</li></ul><h3>Backfire</h3><ul><li>The subject&#x27;s spirit is bound so tightly that it cannot leave the body when he dies: he becomes a zombie with as many hit dice as his former level. When those hit points are gone, the body cannot move until something heals the damage.</li></ul><p><em>The level is printed in a blackletter face where 3 and 5 look alike; read here as 13th level, as for the other spells printed this way.</em></p><p class=\"item-ref\">Archmagic p.60</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"folder": "Archmagics: 13th level"
+},
+{
+"name": "Saving Grace",
+"type": "magic",
+"img": "icons/svg/book.svg",
+"system": {
+"source": "Archmagic p.61",
+"xp": "",
+"gpValue": "",
+"category": "scroll",
+"usable": "M",
+"description": "<p><strong>12th level archmagic</strong> · Components V, S, M · Range 0 · Casting time 1 night · Duration Permanent · Save None · Area Special</p><p class=\"hint\">Read from the text, never memorized. Needs a magic-user of 24th level (casting table) to cast safely; below that, save vs. spells: failure means it simply fails, success means it backfires.</p><h3>Effect</h3><ul><li>Lets a person relive one event of his own past. He is carried back through time to the exact moment, keeping full knowledge of everything he has lived through since, and can go on with his life as he wishes.</li><li>History goes on from that point, sometimes completely changed. The GM can replay campaign history from there (possibly a dull job) or create a new history shaped by the change.</li><li>Afterward he starts to lose his memory of the future. Each day he saves vs. spells to keep it, at -1 the first day, -2 the second and so on. A failure reduces his memories and experience to what fits the time he is now in.</li></ul><h3>Preparations</h3><ul><li>Work out the time of the event to within a quarter of a day (&quot;before dawn of the 122nd day of the year&quot;) and write the date in the blood of an immortal creature on a fresh leaf from the Tree of Ages.</li><li>One potion of youth for every 5 years between the present and the event, all dispelled with a dispel magic by a magic-user of 10th level or higher.</li><li>Caster and subject must travel to the exact place of the event; if that is impossible, the subject wears an amulet of the planes during the casting.</li></ul><h3>Precautions</h3><ul><li>Time is not to be tampered with lightly. The spell changes the flow of time for good, so take the greatest care that the change will not bring bad results far down the stream of time.</li></ul><h3>Casting</h3><ul><li>72 minutes before the casting the subject drinks the dispelled potions of youth and, if needed, puts on the amulet of the planes. Burn the inscribed leaf and sprinkle its ashes under his feet while beseeching the two-faced Lords of Chaos.</li><li>Burn his palms with coals until his resistance breaks and he cries out. Then bind the wounds and let him sleep, chanting the mantra of the Underlord. When he wakes naturally, he is at the exact time and place of the event, memories intact.</li></ul><h3>Backfire</h3><ul><li>If the spell fails or the subject wakes too early, he is wiped from the events of the world he lived in, his spirit swept forever through the stream of time, never reaching the shore of any era.</li><li>Everything he did in his lifetime is undone, except the event he meant to change, which now happens in ways that have nothing to do with him.</li></ul><p class=\"item-ref\">Archmagic p.61</p>",
+"rolls": [
+{
+"label": "Daily memory save vs. spells (-1 per day)",
+"kind": "other",
+"formula": "1d20",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"folder": "Archmagics: 12th level"
+},
+{
+"name": "Twisted Path",
+"type": "magic",
+"img": "icons/svg/book.svg",
+"system": {
+"source": "Archmagic p.62",
+"xp": "",
+"gpValue": "",
+"category": "scroll",
+"usable": "M",
+"description": "<p><strong>10th level archmagic</strong> · Components V, S, M · Range 0 · Casting time 1 night · Duration Permanent · Save None · Area 1 character</p><p class=\"hint\">Read from the text, never memorized. Needs a magic-user of 20th level (casting table) to cast safely; below that, save vs. spells: failure means it simply fails, success means it backfires.</p><h3>Effect</h3><ul><li>The subject reinvents himself by choosing another path for his life: he may change his class and any or all of his proficiencies to suit the new career.</li><li>He keeps the experience points he has earned. The book&#x27;s example: a 9th level fighter who wants to be a magic-user becomes a 10th level magic-user with the same experience. He could have chosen cleric, thief or nearly any class or combination his race and abilities allow.</li><li>It changes only the result, not history: his memories stay the same, even if he becomes a very different character.</li><li>Sometimes his clothes and gear change to suit the new destiny, an uncontrollable side effect that can leave odd traces, such as a note from someone he has never met.</li></ul><h3>Preparations</h3><ul><li>The subject prepares scrolls describing his new path, written by looking into an alternate timeline with the spell text&#x27;s techniques and a trance from a suggestion cast by a magic-user of 12th level or higher.</li><li>Each night he enters the trance and the magic-user puts a quill in his hand; when he sees what might have been more clearly than what is, he writes. Some sessions bring a few words, others hours of work. It takes a month or more.</li><li>He must never see the manuscript while conscious; most casters seal the scrolls as they are written. When they are done he wakes from the last trance with a start, disoriented, at the point in the alternate timeline where his chosen past and his present meet.</li></ul><h3>Precautions</h3><ul><li>The spell sometimes changes the subject&#x27;s gear, magic items included, so remove valuable equipment before it is complete.</li><li>Changed magic items usually become items of similar purpose or value: magic armor or a magic shield worn by a fighter reinvented as a magic-user might become bracers of defense or a ring of protection.</li></ul><h3>Casting</h3><ul><li>Surround the subject with the fourth ward of time and the seal of destiny, broken by the greater sigil of transformation.</li><li>Speak the mantra of rebirth while tearing the scrolls and giving them to the fire of faith. When they are destroyed, past, present and future collide in a cleansing wave that remakes the subject in his chosen image.</li></ul><h3>Backfire</h3><ul><li>The subject&#x27;s personality is changed by the life he chose: he actually lives the other past and may like it better than the real one. What that means is up to the GM, but it can lead to fascinating adventures.</li></ul><p class=\"item-ref\">Archmagic p.62</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"folder": "Archmagics: 10th level"
+},
+{
+"name": "Unbearable Insight",
+"type": "magic",
+"img": "icons/svg/book.svg",
+"system": {
+"source": "Archmagic p.63",
+"xp": "",
+"gpValue": "",
+"category": "scroll",
+"usable": "M",
+"description": "<p><strong>12th level archmagic</strong> · Components V, S, M · Range 0 · Casting time 1 week · Duration Permanent · Save None · Area 1 character</p><p class=\"hint\">Read from the text, never memorized. Needs a magic-user of 24th level (casting table) to cast safely; below that, save vs. spells: failure means it simply fails, success means it backfires.</p><h3>Effect</h3><ul><li>Permanently changes how a character thinks, so he learns twice as fast: every experience award he receives is doubled. Valued by every class.</li><li>The cost: he becomes obsessive and moody, seldom sleeps, and sleeps fitfully. He loses 1 Constitution after the first full month, another at the end of the first year, and another after the third year.</li><li>The loss comes from long fatigue. A potion of vitality with restoration, or a limited wish, cancels it, but only resets the clock: he loses another point a month later unless that is repeated.</li></ul><h3>Preparations</h3><ul><li>A special helmet of steel and silver with no visor or opening to see through. Its inner surface is covered with runes that bind the outer eye. To be of use it must be enchanted to rob the wearer of all senses: a magic-user of 15th level or higher casts enchant an item, blindness and deafness to power the runes.</li></ul><h3>Precautions</h3><ul><li>When the spell takes hold, the sudden rush of information can be overwhelming; bring the senses back one at a time over a week or more. Most subjects lust for knowledge and resist this, but if he is exposed to his new understanding too fast he saves vs. spells or suffers a feeblemind.</li></ul><h3>Casting</h3><ul><li>The subject fasts for a week on unleavened bread and clear water, bathing no more than once a day and calling on the undine as he does, lest the water taint his flesh.</li><li>Blindfold him, lead him to the conjuring chamber and seat him on a stone chair ringed with candles, circling him five times forward and three times back.</li><li>Put the helm on over the blindfold, reciting the silent mantra as the magic shuts off his senses. Over a week his outer eye turns inward. Keep the wards secure so nothing outside disturbs his reverie; if he is disturbed, start again.</li><li>When the ritual has shown him the path to enlightenment he must take off the helm of his own free will. Put out the candles, destroy the helm, and the spell is sealed.</li></ul><h3>Backfire</h3><ul><li>The opposite effect: every experience award he receives is halved, so he advances half as fast. A wish ends the curse but restores nothing lost.</li><li>Casting the ritual again on a victim of the backfire in hope of reversing it automatically drops his Intelligence and Wisdom to 5 and drives him hopelessly mad.</li></ul><p class=\"item-ref\">Archmagic p.63</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"folder": "Archmagics: 12th level"
+},
+{
+"name": "Unnatural Fortitude",
+"type": "magic",
+"img": "icons/svg/book.svg",
+"system": {
+"source": "Archmagic p.64",
+"xp": "",
+"gpValue": "",
+"category": "scroll",
+"usable": "M",
+"description": "<p><strong>12th level archmagic</strong> · Components V, S, M · Range 0 · Casting time 1 week · Duration Permanent · Save None · Area 1 character</p><p class=\"hint\">Read from the text, never memorized. Needs a magic-user of 24th level (casting table) to cast safely; below that, save vs. spells: failure means it simply fails, success means it backfires.</p><h3>Effect</h3><ul><li>Greatly increases the subject&#x27;s vitality: Constitution rises 2 points permanently, and his hit points rise to the most possible for his level and Constitution. The book&#x27;s example: a 9th level fighter with Constitution 15 and 54 hit points goes to Constitution 17 and 117 hit points.</li><li>From then on every hit die he gains at a new level gives its maximum.</li><li>The cost is faster aging: from the moment it takes hold he ages twice as fast, and all penalties for age are doubled.</li></ul><h3>Preparations</h3><ul><li>Only a magic-user who has the healing and herbalism proficiencies can cast it, or he employs an assistant who has them. Either way a proficiency check is needed.</li><li>An amulet of life protection, a potion of vitality and seven potions of extra-healing, all used up in the casting.</li><li>A tank of virgin marble lined with beaten copper, to hold the subject&#x27;s body while his vital essence is transformed.</li><li>A complex mechanism of glass and brass tubing, which takes a team of skilled craftsmen three weeks to build.</li></ul><h3>Precautions</h3><ul><li>The blood should be kept as pure as possible: the subject eats no red meat for three full days before the casting, or there is a 13% chance he becomes a lycanthrope during the change.</li></ul><h3>Casting</h3><ul><li>Bathe the subject and mark his flesh with the twelve greater runes of persistent preservation and the eight signs of twilight (some use charcoal or silvered paint; purists scar the flesh with a knife anointed with corrosives).</li><li>Hang the amulet of life protection on his neck, calling on its powers three times. Mix the potions and have him drink them in no fewer than nine swallows.</li><li>Recite the rest of the spell with the subject repeating each passage; his echo must be perfect, so repeat until satisfied.</li><li>With the left hand over his eyes, kill him with the right, in one stroke that does not damage the body beyond what the spell can restore. Death spells work best.</li><li>When his life force shelters in the amulet, lay the body in the copper tub, open the gate of blood and attach the tubing and harness. For seven days his essence flows through the mechanism, mixing with the potions; on the seventh day he rises, stronger than ever.</li></ul><h3>Backfire</h3><ul><li>The process thins his blood: an unnatural weakness halves his Strength and Constitution. Only a full wish followed by heal reverses it.</li></ul><p class=\"item-ref\">Archmagic p.64</p>",
+"rolls": [
+{
+"label": "Lycanthropy if red meat was eaten (13%)",
+"kind": "other",
+"formula": "1d100",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"folder": "Archmagics: 12th level"
+}
+]
